@@ -1,0 +1,450 @@
+[
+  {
+    "slug": "passport",
+    "cat": "documents",
+    "en": "How do I apply for an e-passport?",
+    "ne": "ई-पासपोर्ट कसरी बनाउने?",
+    "alias": "passport banaune rahadani epassport appointment",
+    "answer": "Start with the Department of Passports pre-enrollment system. Requirements differ for first issue, renewal, minors and applicants abroad.",
+    "answer_ne": "राहदानी विभागको पूर्व-दर्ता प्रणालीबाट सुरु गर्नुहोस्। नयाँ, नवीकरण, नाबालक र विदेशबाट आवेदनका कागजात फरक हुन सक्छन्।",
+    "steps": [
+      "Read the document checklist for your application type.",
+      "Complete pre-enrollment through the official portal.",
+      "Follow appointment, biometric and collection instructions."
+    ],
+    "url": "https://nepalpassport.gov.np/en",
+    "authority": "Department of Passports"
+  },
+  {
+    "slug": "passport-status",
+    "cat": "documents",
+    "en": "How can I track my passport application?",
+    "ne": "राहदानीको अवस्था कसरी हेर्ने?",
+    "alias": "passport status ready check rahadani",
+    "answer": "Use the Department of Passports application or delivery information; the issuing office may publish separate collection instructions.",
+    "answer_ne": "राहदानी विभागको आवेदन वा वितरणसम्बन्धी जानकारी हेर्नुहोस्। सम्बन्धित कार्यालयको सूचना पनि जाँच्नुहोस्।",
+    "steps": [
+      "Keep your application receipt handy.",
+      "Open the department website and find the relevant status or delivery service.",
+      "Contact your issuing office if your record is missing."
+    ],
+    "url": "https://nepalpassport.gov.np/en",
+    "authority": "Department of Passports"
+  },
+  {
+    "slug": "national-id",
+    "cat": "documents",
+    "en": "How do I apply for a National ID?",
+    "ne": "राष्ट्रिय परिचयपत्र कसरी बनाउने?",
+    "alias": "nid rastriya parichaya patra form national identity",
+    "answer": "The Department of National ID and Civil Registration provides enrollment information and citizen services. Follow its current instructions for enrollment and biometrics.",
+    "answer_ne": "राष्ट्रिय परिचयपत्र तथा पञ्जीकरण विभागको दर्ता तथा बायोमेट्रिकसम्बन्धी हालको निर्देशन पालना गर्नुहोस्।",
+    "steps": [
+      "Open the citizen portal.",
+      "Check required documents and enrollment options.",
+      "Attend the assigned enrollment office if required."
+    ],
+    "url": "https://citizenportal.donidcr.gov.np/en",
+    "authority": "DONIDCR"
+  },
+  {
+    "slug": "nid-status",
+    "cat": "documents",
+    "en": "How do I find my National ID number?",
+    "ne": "राष्ट्रिय परिचय नम्बर कसरी हेर्ने?",
+    "alias": "nin nid number status check parichaya patra",
+    "answer": "Use the official citizen portal's National ID number lookup. Do not submit identity details on unofficial lookup sites.",
+    "answer_ne": "आधिकारिक नागरिक पोर्टलबाट राष्ट्रिय परिचय नम्बर खोज्नुहोस्। अनधिकृत वेबसाइटमा व्यक्तिगत विवरण नदिनुहोस्।",
+    "steps": [
+      "Open the official lookup.",
+      "Enter only the information requested on that government portal.",
+      "Contact the department if the record is unavailable."
+    ],
+    "url": "https://citizenportal.donidcr.gov.np/en/check-national-id-number",
+    "authority": "DONIDCR"
+  },
+  {
+    "slug": "citizenship",
+    "cat": "documents",
+    "en": "Where do I apply for citizenship?",
+    "ne": "नागरिकता कहाँ र कसरी बनाउने?",
+    "alias": "nagarikta citizenship dao cdo sifaris",
+    "answer": "Citizenship services are handled by the relevant administration office. The requirements depend on the legal basis and individual circumstances.",
+    "answer_ne": "नागरिकतासम्बन्धी सेवा सम्बन्धित प्रशासन कार्यालयबाट लिन सकिन्छ। आवश्यक कागजात कानुनी आधार र अवस्थाअनुसार फरक हुन्छन्।",
+    "steps": [
+      "Find your district administration office.",
+      "Ask for the citizen charter and relevant document list.",
+      "Confirm whether a ward recommendation and in-person visit are required."
+    ],
+    "url": "https://moha.gov.np/en/office-directory",
+    "authority": "Ministry of Home Affairs"
+  },
+  {
+    "slug": "birth-registration",
+    "cat": "documents",
+    "en": "How do I register a birth?",
+    "ne": "जन्म दर्ता कसरी गर्ने?",
+    "alias": "janma darta birth certificate ward",
+    "answer": "Birth registration is a civil registration service. Consult your local registrar or ward office and the department's current instructions.",
+    "answer_ne": "जन्म दर्ताका लागि स्थानीय पञ्जिकाधिकारी वा वडा कार्यालय र विभागको हालको निर्देशन हेर्नुहोस्।",
+    "steps": [
+      "Check the civil registration guidance.",
+      "Confirm documents with your ward office.",
+      "Submit the application and follow the registrar's instructions."
+    ],
+    "url": "https://www.donidcr.gov.np/",
+    "authority": "DONIDCR"
+  },
+  {
+    "slug": "marriage-registration",
+    "cat": "documents",
+    "en": "How do I register a marriage?",
+    "ne": "विवाह दर्ता कसरी गर्ने?",
+    "alias": "bihe bibaha darta marriage certificate",
+    "answer": "Marriage registration is handled through the relevant civil registration authority. Ask the local registrar about eligibility, documents and attendance requirements.",
+    "answer_ne": "विवाह दर्ताका लागि सम्बन्धित पञ्जिकाधिकारीसँग योग्यता, कागजात र उपस्थितिसम्बन्धी जानकारी लिनुहोस्।",
+    "steps": [
+      "Read civil registration information.",
+      "Contact the appropriate ward office.",
+      "Confirm the applicable procedure for your circumstances."
+    ],
+    "url": "https://www.donidcr.gov.np/",
+    "authority": "DONIDCR"
+  },
+  {
+    "slug": "police-clearance",
+    "cat": "documents",
+    "en": "How do I get a police clearance report?",
+    "ne": "प्रहरी चारित्रिक प्रमाणपत्र कसरी लिने?",
+    "alias": "police report character certificate pcc police clearance",
+    "answer": "Nepal Police provides an online police clearance service. Use its public services page to access the current application system.",
+    "answer_ne": "नेपाल प्रहरीको सार्वजनिक सेवा पृष्ठबाट अनलाइन प्रहरी चारित्रिक प्रमाणपत्रको आवेदन प्रणाली खोल्नुहोस्।",
+    "steps": [
+      "Open Nepal Police public services.",
+      "Choose Police Clearance Report and follow the application instructions.",
+      "Track the request using the official system."
+    ],
+    "url": "https://nepalpolice.gov.np/ne/public-services/general-police-services/",
+    "authority": "Nepal Police"
+  },
+  {
+    "slug": "license",
+    "cat": "transport",
+    "en": "How do I apply for a driving licence?",
+    "ne": "सवारी चालक अनुमतिपत्रको आवेदन कसरी दिने?",
+    "alias": "license licence driving trial form yatayat bike scooter",
+    "answer": "The Department of Transport Management lists provincial portals for new licences and renewals. Select the applicable province and office.",
+    "answer_ne": "यातायात व्यवस्था विभागको सूचीबाट सम्बन्धित प्रदेशको पोर्टल छानेर नयाँ लाइसेन्स वा नवीकरणको प्रक्रिया हेर्नुहोस्।",
+    "steps": [
+      "Choose the province and relevant office.",
+      "Check eligibility and available appointment options.",
+      "Follow the official examination and biometric instructions."
+    ],
+    "url": "https://dotm.gov.np/pages/driving-license-and-vehicle-registration-system-1/",
+    "authority": "Department of Transport Management"
+  },
+  {
+    "slug": "license-status",
+    "cat": "transport",
+    "en": "How do I check whether my licence is ready?",
+    "ne": "लाइसेन्स छापिएको छ कि छैन कसरी हेर्ने?",
+    "alias": "license print check smart card status licence",
+    "answer": "Check the official transport portal or the issuing office's published notices for licence status.",
+    "answer_ne": "लाइसेन्सको अवस्था सम्बन्धित यातायात पोर्टल वा जारी गर्ने कार्यालयको सूचनाबाट जाँच्नुहोस्।",
+    "steps": [
+      "Keep your application or licence details ready.",
+      "Open the official licence system.",
+      "Confirm collection instructions with the issuing office."
+    ],
+    "url": "https://applydl.dotm.gov.np/licensecheck",
+    "authority": "Department of Transport Management"
+  },
+  {
+    "slug": "vehicle-renewal",
+    "cat": "transport",
+    "en": "Where do I renew vehicle registration?",
+    "ne": "ब्लुबुक नवीकरण कहाँ गर्ने?",
+    "alias": "bluebook blue book renewal vehicle tax renew yatayat",
+    "answer": "Vehicle registration and renewal services are administered through transport offices and provincial systems. Check your province's current process and charges.",
+    "answer_ne": "सवारी दर्ता तथा नवीकरणका लागि सम्बन्धित प्रदेशको यातायात कार्यालयको प्रक्रिया र शुल्क जाँच्नुहोस्।",
+    "steps": [
+      "Select your province's official transport portal.",
+      "Check renewal documents and applicable charges.",
+      "Follow payment and office verification instructions."
+    ],
+    "url": "https://dotm.gov.np/pages/driving-license-and-vehicle-registration-system-1/",
+    "authority": "Department of Transport Management"
+  },
+  {
+    "slug": "see-result",
+    "cat": "education",
+    "en": "Where can I check SEE results?",
+    "ne": "एसईईको नतिजा कसरी हेर्ने?",
+    "alias": "see result class 10 grade 10 gpa natija",
+    "answer": "The National Examination Board publishes result notices and directs students to authorized result channels. Wait for an official release.",
+    "answer_ne": "राष्ट्रिय परीक्षा बोर्डले नतिजा प्रकाशनको सूचना र आधिकारिक माध्यम उपलब्ध गराउँछ। आधिकारिक प्रकाशनपछि मात्र नतिजा हेर्नुहोस्।",
+    "steps": [
+      "Open NEB and read the latest SEE notice.",
+      "Use the result channel named in that notice.",
+      "Enter exam details only on the authorized service."
+    ],
+    "url": "https://neb.gov.np/",
+    "authority": "National Examination Board"
+  },
+  {
+    "slug": "class12-result",
+    "cat": "education",
+    "en": "Where can I check Class 12 results?",
+    "ne": "कक्षा १२ को नतिजा कसरी हेर्ने?",
+    "alias": "neb class 12 grade 12 result natija marksheet",
+    "answer": "Check the National Examination Board for the result announcement and authorized result service for your examination year.",
+    "answer_ne": "आफ्नो परीक्षा वर्षको नतिजा र आधिकारिक नतिजा हेर्ने माध्यम राष्ट्रिय परीक्षा बोर्डबाट जाँच्नुहोस्।",
+    "steps": [
+      "Find the relevant result announcement.",
+      "Follow the linked result service.",
+      "Read any re-totaling or supplementary exam instructions if needed."
+    ],
+    "url": "https://neb.gov.np/",
+    "authority": "National Examination Board"
+  },
+  {
+    "slug": "tu-result",
+    "cat": "education",
+    "en": "Where can I find TU exam results?",
+    "ne": "त्रिभुवन विश्वविद्यालयको नतिजा कहाँ हेर्ने?",
+    "alias": "tu result bachelor exam routine tribhuvan university",
+    "answer": "Tribhuvan University's Office of the Controller of Examinations publishes exam notices and results. Match the program, year and exam type.",
+    "answer_ne": "त्रिभुवन विश्वविद्यालय परीक्षा नियन्त्रण कार्यालयबाट आफ्नो तह, वर्ष र परीक्षाको प्रकारअनुसार नतिजा हेर्नुहोस्।",
+    "steps": [
+      "Open the examination office site.",
+      "Select the appropriate result or notice.",
+      "Use the official result service provided for your program."
+    ],
+    "url": "https://exam.tu.edu.np/",
+    "authority": "Tribhuvan University"
+  },
+  {
+    "slug": "lok-sewa",
+    "cat": "jobs",
+    "en": "How do I apply for Lok Sewa vacancies?",
+    "ne": "लोक सेवा आयोगको आवेदन कसरी दिने?",
+    "alias": "loksewa lok sewa vacancy government job syllabus psc",
+    "answer": "The Public Service Commission publishes vacancy announcements, eligibility criteria, application instructions and exam notices.",
+    "answer_ne": "लोक सेवा आयोगको विज्ञापनमा योग्यता, आवेदन प्रक्रिया र परीक्षा सूचना हेर्नुहोस्।",
+    "steps": [
+      "Read the vacancy notice and eligibility criteria.",
+      "Use the application system linked by PSC.",
+      "Keep the submission record and monitor examination notices."
+    ],
+    "url": "https://psc.gov.np/",
+    "authority": "Public Service Commission"
+  },
+  {
+    "slug": "labor-permit",
+    "cat": "jobs",
+    "en": "How do I obtain a foreign labour permit?",
+    "ne": "वैदेशिक रोजगारीको श्रम स्वीकृति कसरी लिने?",
+    "alias": "shram swikriti labour labor permit feims bidesh",
+    "answer": "The Department of Foreign Employment provides labour approval services through FEIMS. Requirements depend on the employment and approval type.",
+    "answer_ne": "वैदेशिक रोजगार विभागले FEIMS मार्फत श्रम स्वीकृति सेवा दिन्छ। आवश्यक कागजात रोजगारी र स्वीकृतिको प्रकारअनुसार फरक हुन्छन्।",
+    "steps": [
+      "Read the department's guidance for your approval type.",
+      "Open FEIMS through the official department website.",
+      "Complete the requirements and monitor the application."
+    ],
+    "url": "https://dofe.gov.np/",
+    "authority": "Department of Foreign Employment"
+  },
+  {
+    "slug": "foreign-jobs",
+    "cat": "jobs",
+    "en": "How can I verify a foreign job offer?",
+    "ne": "वैदेशिक रोजगारीको प्रस्ताव कसरी जाँच्ने?",
+    "alias": "manpower demand foreign job approval fake visa bidesh",
+    "answer": "Use the Department of Foreign Employment's job search and pre-approval search to check recruitment information. Do not pay based only on social media messages.",
+    "answer_ne": "वैदेशिक रोजगार विभागको रोजगारी खोजी र पूर्व स्वीकृति खोजीबाट विवरण जाँच्नुहोस्। सामाजिक सञ्जालको सन्देशकै भरमा रकम नतिर्नुहोस्।",
+    "steps": [
+      "Check the job and pre-approval details.",
+      "Compare the employer, recruiter and written terms.",
+      "Contact the department if details conflict or you suspect fraud."
+    ],
+    "url": "https://dofe.gov.np/services-list/",
+    "authority": "Department of Foreign Employment"
+  },
+  {
+    "slug": "pan",
+    "cat": "money",
+    "en": "How do I register for a personal PAN?",
+    "ne": "व्यक्तिगत प्यान नम्बर कसरी लिने?",
+    "alias": "pan card ppan tax number ird pan banaune",
+    "answer": "The Inland Revenue Department provides personal PAN registration through its taxpayer services. Follow the current registration instructions.",
+    "answer_ne": "आन्तरिक राजस्व विभागको करदाता सेवाबाट व्यक्तिगत प्यान दर्ता गर्न सकिन्छ। हालको दर्ता निर्देशन पालना गर्नुहोस्।",
+    "steps": [
+      "Read the IRD registration guidance.",
+      "Open the taxpayer portal from IRD.",
+      "Complete the required identity verification through the official system."
+    ],
+    "url": "https://ird.gov.np/faq/",
+    "authority": "Inland Revenue Department"
+  },
+  {
+    "slug": "ipo-result",
+    "cat": "money",
+    "en": "How do I check my IPO allotment?",
+    "ne": "आईपीओको नतिजा कसरी हेर्ने?",
+    "alias": "ipo result allotment boid meroshare share paryo",
+    "answer": "CDSC provides an official IPO result service. Check only after allotment has been announced and never share your BOID on unofficial sites.",
+    "answer_ne": "बाँडफाँटपछि सीडीएससीको आधिकारिक आईपीओ नतिजा सेवाबाट जाँच्नुहोस्। अनधिकृत वेबसाइटमा BOID नदिनुहोस्।",
+    "steps": [
+      "Open CDSC and select IPO Result.",
+      "Choose the relevant issue.",
+      "Enter the requested BOID on the official result portal."
+    ],
+    "url": "https://cdsc.com.np/",
+    "authority": "CDS and Clearing Ltd."
+  },
+  {
+    "slug": "meroshare",
+    "cat": "money",
+    "en": "Where do I access Mero Share?",
+    "ne": "मेरो शेयर कसरी खोल्ने?",
+    "alias": "mero share meroshare login demat password my asba",
+    "answer": "Mero Share is a CDSC service for demat account holders. Access the service through CDSC and contact your depository participant for account issues.",
+    "answer_ne": "मेरो शेयर सीडीएससीको सेवा हो। आधिकारिक लिङ्कबाट खोल्नुहोस् र खाता समस्याका लागि आफ्नो निक्षेप सदस्यलाई सम्पर्क गर्नुहोस्।",
+    "steps": [
+      "Open the CDSC website and choose Mero Share.",
+      "Use your own login details on the official service only.",
+      "Contact your DP if activation or recovery is needed."
+    ],
+    "url": "https://cdsc.com.np/?type=meroshare",
+    "authority": "CDS and Clearing Ltd."
+  },
+  {
+    "slug": "exchange-rate",
+    "cat": "money",
+    "en": "Where can I check Nepal's exchange rates?",
+    "ne": "आजको विदेशी विनिमय दर कहाँ हेर्ने?",
+    "alias": "dollar usd npr exchange rate aaj ko rate paisa",
+    "answer": "Nepal Rastra Bank publishes foreign exchange rates. A bank or remittance provider may quote a different transaction rate or fees.",
+    "answer_ne": "नेपाल राष्ट्र बैंकले विदेशी विनिमय दर प्रकाशन गर्छ। बैंक वा रेमिट्यान्सको कारोबार दर र शुल्क फरक हुन सक्छ।",
+    "steps": [
+      "Open the NRB website and select Foreign Exchange Rates.",
+      "Check the date, currency and buy or sell column.",
+      "Confirm the final transaction quote with your provider."
+    ],
+    "url": "https://www.nrb.org.np/",
+    "authority": "Nepal Rastra Bank"
+  },
+  {
+    "slug": "electricity-bill",
+    "cat": "daily",
+    "en": "How can I check my electricity bill?",
+    "ne": "बिजुलीको बिल कसरी हेर्ने?",
+    "alias": "nea electricity bill batti bijuli meter bill payment",
+    "answer": "Nepal Electricity Authority provides a bill lookup entry point. Use your customer information from a previous bill.",
+    "answer_ne": "नेपाल विद्युत प्राधिकरणको बिल जाँच सेवामा पुरानो बिलको ग्राहक विवरण प्रयोग गर्नुहोस्।",
+    "steps": [
+      "Open NEA and select Check Bill.",
+      "Enter the customer details requested there.",
+      "Verify the amount before paying through an authorized channel."
+    ],
+    "url": "https://www.nea.org.np/np",
+    "authority": "Nepal Electricity Authority"
+  },
+  {
+    "slug": "power-outage",
+    "cat": "daily",
+    "en": "Where can I check power outage notices?",
+    "ne": "बिजुली अवरुद्ध भएको सूचना कहाँ हेर्ने?",
+    "alias": "loadshedding batti gayo power cut maintenance",
+    "answer": "NEA provides notices and information for power interruptions and scheduled maintenance. Local distribution offices may have additional updates.",
+    "answer_ne": "विद्युत अवरोध र मर्मतसम्भारको सूचना प्राधिकरण वा स्थानीय वितरण केन्द्रबाट हेर्नुहोस्।",
+    "steps": [
+      "Check NEA notices and FAQ.",
+      "Identify your local distribution center.",
+      "Contact the center for unresolved local outages."
+    ],
+    "url": "https://www.nea.org.np/index.php/en/faq",
+    "authority": "Nepal Electricity Authority"
+  },
+  {
+    "slug": "weather",
+    "cat": "daily",
+    "en": "Where can I check today's weather forecast?",
+    "ne": "आजको मौसम कस्तो छ?",
+    "alias": "weather mausam aaja ko pani rain forecast kathmandu janakpur",
+    "answer": "The Department of Hydrology and Meteorology publishes forecasts and weather warnings. Use the most recent bulletin for your location.",
+    "answer_ne": "जल तथा मौसम विज्ञान विभागको आफ्नो स्थानसँग सम्बन्धित पछिल्लो मौसम पूर्वानुमान र चेतावनी हेर्नुहोस्।",
+    "steps": [
+      "Open the official meteorological forecast division.",
+      "Select the latest city or regional forecast.",
+      "Check warnings before travel or outdoor work."
+    ],
+    "url": "https://dhm.gov.np/mfd/",
+    "authority": "Department of Hydrology and Meteorology"
+  },
+  {
+    "slug": "flood-warning",
+    "cat": "daily",
+    "en": "Where can I find flood warnings?",
+    "ne": "बाढीको चेतावनी कहाँ हेर्ने?",
+    "alias": "flood alert badhi river level monsoon",
+    "answer": "DHM publishes hydrological information and flood forecasts. Follow local authorities' emergency instructions if there is immediate danger.",
+    "answer_ne": "बाढी पूर्वानुमान र नदीको जानकारी जल तथा मौसम विज्ञान विभागबाट हेर्नुहोस्। तत्काल जोखिममा स्थानीय निकायको निर्देशन पालना गर्नुहोस्।",
+    "steps": [
+      "Check the latest flood bulletin and river observations.",
+      "Match the warning to your location.",
+      "Follow local emergency instructions and avoid unsafe crossings."
+    ],
+    "url": "https://www.dhm.gov.np/",
+    "authority": "Department of Hydrology and Meteorology"
+  },
+  {
+    "slug": "health-insurance",
+    "cat": "health",
+    "en": "How do I enroll in health insurance?",
+    "ne": "स्वास्थ्य बीमा कसरी गर्ने?",
+    "alias": "swasthya bima health insurance renewal hospital",
+    "answer": "The Health Insurance Board publishes enrollment and service information. Confirm the latest contribution, eligibility and participating facility details directly.",
+    "answer_ne": "स्वास्थ्य बीमा बोर्डबाट दर्ता, योगदान रकम, योग्यता र सूचीकृत स्वास्थ्य संस्थाको हालको जानकारी लिनुहोस्।",
+    "steps": [
+      "Open the board's official site.",
+      "Check enrollment or renewal guidance and local contact details.",
+      "Confirm the selected service provider and coverage conditions."
+    ],
+    "url": "https://hib.gov.np/",
+    "authority": "Health Insurance Board"
+  },
+  {
+    "slug": "voter-list",
+    "cat": "civic",
+    "en": "How can I check my voter registration?",
+    "ne": "मतदाता नामावली कसरी हेर्ने?",
+    "alias": "voter list matadata namawali election card registration",
+    "answer": "The Election Commission publishes voter registration and voter list services. Use the current portal and instructions for your area.",
+    "answer_ne": "निर्वाचन आयोगको हालको मतदाता नामावली र दर्ता सेवा आफ्नो क्षेत्रअनुसार प्रयोग गर्नुहोस्।",
+    "steps": [
+      "Open the Election Commission website.",
+      "Find the voter list or registration service.",
+      "Check current instructions for corrections or enrollment."
+    ],
+    "url": "https://election.gov.np/",
+    "authority": "Election Commission"
+  },
+  {
+    "slug": "district-office",
+    "cat": "civic",
+    "en": "How do I find my district administration office?",
+    "ne": "जिल्ला प्रशासन कार्यालयको सम्पर्क कसरी खोज्ने?",
+    "alias": "dao cdo jilla prasasan office contact district",
+    "answer": "The Ministry of Home Affairs maintains a directory of district administration and subordinate offices.",
+    "answer_ne": "गृह मन्त्रालयको निर्देशिकाबाट जिल्ला प्रशासन तथा मातहतका कार्यालयको सम्पर्क पत्ता लगाउनुहोस्।",
+    "steps": [
+      "Open the official office directory.",
+      "Find the district or relevant administration office.",
+      "Confirm current service hours and document requirements before visiting."
+    ],
+    "url": "https://moha.gov.np/en/office-directory",
+    "authority": "Ministry of Home Affairs"
+  }
+]

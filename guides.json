@@ -1,0 +1,1335 @@
+[
+  {
+    "slug": "passport",
+    "cat": "documents",
+    "en": "How do I apply for an e-passport?",
+    "ne": "ई-पासपोर्ट कसरी बनाउने?",
+    "alias": "passport banaune rahadani epassport appointment",
+    "answer": "Start with the Department of Passports pre-enrollment system. Requirements differ for first issue, renewal, minors and applicants abroad.",
+    "answer_ne": "राहदानी विभागको पूर्व-दर्ता प्रणालीबाट सुरु गर्नुहोस्। नयाँ, नवीकरण, नाबालक र विदेशबाट आवेदनका कागजात फरक हुन सक्छन्।",
+    "steps": [
+      "Read the document checklist for your application type.",
+      "Complete pre-enrollment through the official portal.",
+      "Follow appointment, biometric and collection instructions."
+    ],
+    "url": "https://nepalpassport.gov.np/en",
+    "authority": "Department of Passports"
+  },
+  {
+    "slug": "passport-status",
+    "cat": "documents",
+    "en": "How can I track my passport application?",
+    "ne": "राहदानीको अवस्था कसरी हेर्ने?",
+    "alias": "passport status ready check rahadani",
+    "answer": "Use the Department of Passports application or delivery information; the issuing office may publish separate collection instructions.",
+    "answer_ne": "राहदानी विभागको आवेदन वा वितरणसम्बन्धी जानकारी हेर्नुहोस्। सम्बन्धित कार्यालयको सूचना पनि जाँच्नुहोस्।",
+    "steps": [
+      "Keep your application receipt handy.",
+      "Open the department website and find the relevant status or delivery service.",
+      "Contact your issuing office if your record is missing."
+    ],
+    "url": "https://nepalpassport.gov.np/en",
+    "authority": "Department of Passports"
+  },
+  {
+    "slug": "national-id",
+    "cat": "documents",
+    "en": "How do I apply for a National ID?",
+    "ne": "राष्ट्रिय परिचयपत्र कसरी बनाउने?",
+    "alias": "nid rastriya parichaya patra form national identity",
+    "answer": "The Department of National ID and Civil Registration provides enrollment information and citizen services. Follow its current instructions for enrollment and biometrics.",
+    "answer_ne": "राष्ट्रिय परिचयपत्र तथा पञ्जीकरण विभागको दर्ता तथा बायोमेट्रिकसम्बन्धी हालको निर्देशन पालना गर्नुहोस्।",
+    "steps": [
+      "Open the citizen portal.",
+      "Check required documents and enrollment options.",
+      "Attend the assigned enrollment office if required."
+    ],
+    "url": "https://citizenportal.donidcr.gov.np/en",
+    "authority": "DONIDCR"
+  },
+  {
+    "slug": "nid-status",
+    "cat": "documents",
+    "en": "How do I find my National ID number?",
+    "ne": "राष्ट्रिय परिचय नम्बर कसरी हेर्ने?",
+    "alias": "nin nid number status check parichaya patra",
+    "answer": "Use the official citizen portal's National ID number lookup. Do not submit identity details on unofficial lookup sites.",
+    "answer_ne": "आधिकारिक नागरिक पोर्टलबाट राष्ट्रिय परिचय नम्बर खोज्नुहोस्। अनधिकृत वेबसाइटमा व्यक्तिगत विवरण नदिनुहोस्।",
+    "steps": [
+      "Open the official lookup.",
+      "Enter only the information requested on that government portal.",
+      "Contact the department if the record is unavailable."
+    ],
+    "url": "https://citizenportal.donidcr.gov.np/en/check-national-id-number",
+    "authority": "DONIDCR"
+  },
+  {
+    "slug": "citizenship",
+    "cat": "documents",
+    "en": "Where do I apply for citizenship?",
+    "ne": "नागरिकता कहाँ र कसरी बनाउने?",
+    "alias": "nagarikta citizenship dao cdo sifaris",
+    "answer": "Citizenship services are handled by the relevant administration office. The requirements depend on the legal basis and individual circumstances.",
+    "answer_ne": "नागरिकतासम्बन्धी सेवा सम्बन्धित प्रशासन कार्यालयबाट लिन सकिन्छ। आवश्यक कागजात कानुनी आधार र अवस्थाअनुसार फरक हुन्छन्।",
+    "steps": [
+      "Find your district administration office.",
+      "Ask for the citizen charter and relevant document list.",
+      "Confirm whether a ward recommendation and in-person visit are required."
+    ],
+    "url": "https://moha.gov.np/en/office-directory",
+    "authority": "Ministry of Home Affairs"
+  },
+  {
+    "slug": "birth-registration",
+    "cat": "documents",
+    "en": "How do I register a birth?",
+    "ne": "जन्म दर्ता कसरी गर्ने?",
+    "alias": "janma darta birth certificate ward",
+    "answer": "Birth registration is a civil registration service. Consult your local registrar or ward office and the department's current instructions.",
+    "answer_ne": "जन्म दर्ताका लागि स्थानीय पञ्जिकाधिकारी वा वडा कार्यालय र विभागको हालको निर्देशन हेर्नुहोस्।",
+    "steps": [
+      "Check the civil registration guidance.",
+      "Confirm documents with your ward office.",
+      "Submit the application and follow the registrar's instructions."
+    ],
+    "url": "https://www.donidcr.gov.np/",
+    "authority": "DONIDCR"
+  },
+  {
+    "slug": "marriage-registration",
+    "cat": "documents",
+    "en": "How do I register a marriage?",
+    "ne": "विवाह दर्ता कसरी गर्ने?",
+    "alias": "bihe bibaha darta marriage certificate",
+    "answer": "Marriage registration is handled through the relevant civil registration authority. Ask the local registrar about eligibility, documents and attendance requirements.",
+    "answer_ne": "विवाह दर्ताका लागि सम्बन्धित पञ्जिकाधिकारीसँग योग्यता, कागजात र उपस्थितिसम्बन्धी जानकारी लिनुहोस्।",
+    "steps": [
+      "Read civil registration information.",
+      "Contact the appropriate ward office.",
+      "Confirm the applicable procedure for your circumstances."
+    ],
+    "url": "https://www.donidcr.gov.np/",
+    "authority": "DONIDCR"
+  },
+  {
+    "slug": "police-clearance",
+    "cat": "documents",
+    "en": "How do I get a police clearance report?",
+    "ne": "प्रहरी चारित्रिक प्रमाणपत्र कसरी लिने?",
+    "alias": "police report character certificate pcc police clearance",
+    "answer": "Nepal Police provides an online police clearance service. Use its public services page to access the current application system.",
+    "answer_ne": "नेपाल प्रहरीको सार्वजनिक सेवा पृष्ठबाट अनलाइन प्रहरी चारित्रिक प्रमाणपत्रको आवेदन प्रणाली खोल्नुहोस्।",
+    "steps": [
+      "Open Nepal Police public services.",
+      "Choose Police Clearance Report and follow the application instructions.",
+      "Track the request using the official system."
+    ],
+    "url": "https://nepalpolice.gov.np/ne/public-services/general-police-services/",
+    "authority": "Nepal Police"
+  },
+  {
+    "slug": "license",
+    "cat": "transport",
+    "en": "How do I apply for a driving licence?",
+    "ne": "सवारी चालक अनुमतिपत्रको आवेदन कसरी दिने?",
+    "alias": "license licence driving trial form yatayat bike scooter",
+    "answer": "The Department of Transport Management lists provincial portals for new licences and renewals. Select the applicable province and office.",
+    "answer_ne": "यातायात व्यवस्था विभागको सूचीबाट सम्बन्धित प्रदेशको पोर्टल छानेर नयाँ लाइसेन्स वा नवीकरणको प्रक्रिया हेर्नुहोस्।",
+    "steps": [
+      "Choose the province and relevant office.",
+      "Check eligibility and available appointment options.",
+      "Follow the official examination and biometric instructions."
+    ],
+    "url": "https://dotm.gov.np/pages/driving-license-and-vehicle-registration-system-1/",
+    "authority": "Department of Transport Management"
+  },
+  {
+    "slug": "license-status",
+    "cat": "transport",
+    "en": "How do I check whether my licence is ready?",
+    "ne": "लाइसेन्स छापिएको छ कि छैन कसरी हेर्ने?",
+    "alias": "license print check smart card status licence",
+    "answer": "Check the official transport portal or the issuing office's published notices for licence status.",
+    "answer_ne": "लाइसेन्सको अवस्था सम्बन्धित यातायात पोर्टल वा जारी गर्ने कार्यालयको सूचनाबाट जाँच्नुहोस्।",
+    "steps": [
+      "Keep your application or licence details ready.",
+      "Open the official licence system.",
+      "Confirm collection instructions with the issuing office."
+    ],
+    "url": "https://applydl.dotm.gov.np/licensecheck",
+    "authority": "Department of Transport Management"
+  },
+  {
+    "slug": "vehicle-renewal",
+    "cat": "transport",
+    "en": "Where do I renew vehicle registration?",
+    "ne": "ब्लुबुक नवीकरण कहाँ गर्ने?",
+    "alias": "bluebook blue book renewal vehicle tax renew yatayat",
+    "answer": "Vehicle registration and renewal services are administered through transport offices and provincial systems. Check your province's current process and charges.",
+    "answer_ne": "सवारी दर्ता तथा नवीकरणका लागि सम्बन्धित प्रदेशको यातायात कार्यालयको प्रक्रिया र शुल्क जाँच्नुहोस्।",
+    "steps": [
+      "Select your province's official transport portal.",
+      "Check renewal documents and applicable charges.",
+      "Follow payment and office verification instructions."
+    ],
+    "url": "https://dotm.gov.np/pages/driving-license-and-vehicle-registration-system-1/",
+    "authority": "Department of Transport Management"
+  },
+  {
+    "slug": "see-result",
+    "cat": "education",
+    "en": "Where can I check SEE results?",
+    "ne": "एसईईको नतिजा कसरी हेर्ने?",
+    "alias": "see result class 10 grade 10 gpa natija",
+    "answer": "The National Examination Board publishes result notices and directs students to authorized result channels. Wait for an official release.",
+    "answer_ne": "राष्ट्रिय परीक्षा बोर्डले नतिजा प्रकाशनको सूचना र आधिकारिक माध्यम उपलब्ध गराउँछ। आधिकारिक प्रकाशनपछि मात्र नतिजा हेर्नुहोस्।",
+    "steps": [
+      "Open NEB and read the latest SEE notice.",
+      "Use the result channel named in that notice.",
+      "Enter exam details only on the authorized service."
+    ],
+    "url": "https://neb.gov.np/",
+    "authority": "National Examination Board"
+  },
+  {
+    "slug": "class12-result",
+    "cat": "education",
+    "en": "Where can I check Class 12 results?",
+    "ne": "कक्षा १२ को नतिजा कसरी हेर्ने?",
+    "alias": "neb class 12 grade 12 result natija marksheet",
+    "answer": "Check the National Examination Board for the result announcement and authorized result service for your examination year.",
+    "answer_ne": "आफ्नो परीक्षा वर्षको नतिजा र आधिकारिक नतिजा हेर्ने माध्यम राष्ट्रिय परीक्षा बोर्डबाट जाँच्नुहोस्।",
+    "steps": [
+      "Find the relevant result announcement.",
+      "Follow the linked result service.",
+      "Read any re-totaling or supplementary exam instructions if needed."
+    ],
+    "url": "https://neb.gov.np/",
+    "authority": "National Examination Board"
+  },
+  {
+    "slug": "tu-result",
+    "cat": "education",
+    "en": "Where can I find TU exam results?",
+    "ne": "त्रिभुवन विश्वविद्यालयको नतिजा कहाँ हेर्ने?",
+    "alias": "tu result bachelor exam routine tribhuvan university",
+    "answer": "Tribhuvan University's Office of the Controller of Examinations publishes exam notices and results. Match the program, year and exam type.",
+    "answer_ne": "त्रिभुवन विश्वविद्यालय परीक्षा नियन्त्रण कार्यालयबाट आफ्नो तह, वर्ष र परीक्षाको प्रकारअनुसार नतिजा हेर्नुहोस्।",
+    "steps": [
+      "Open the examination office site.",
+      "Select the appropriate result or notice.",
+      "Use the official result service provided for your program."
+    ],
+    "url": "https://exam.tu.edu.np/",
+    "authority": "Tribhuvan University"
+  },
+  {
+    "slug": "lok-sewa",
+    "cat": "jobs",
+    "en": "How do I apply for Lok Sewa vacancies?",
+    "ne": "लोक सेवा आयोगको आवेदन कसरी दिने?",
+    "alias": "loksewa lok sewa vacancy government job syllabus psc",
+    "answer": "The Public Service Commission publishes vacancy announcements, eligibility criteria, application instructions and exam notices.",
+    "answer_ne": "लोक सेवा आयोगको विज्ञापनमा योग्यता, आवेदन प्रक्रिया र परीक्षा सूचना हेर्नुहोस्।",
+    "steps": [
+      "Read the vacancy notice and eligibility criteria.",
+      "Use the application system linked by PSC.",
+      "Keep the submission record and monitor examination notices."
+    ],
+    "url": "https://psc.gov.np/",
+    "authority": "Public Service Commission"
+  },
+  {
+    "slug": "labor-permit",
+    "cat": "jobs",
+    "en": "How do I obtain a foreign labour permit?",
+    "ne": "वैदेशिक रोजगारीको श्रम स्वीकृति कसरी लिने?",
+    "alias": "shram swikriti labour labor permit feims bidesh",
+    "answer": "The Department of Foreign Employment provides labour approval services through FEIMS. Requirements depend on the employment and approval type.",
+    "answer_ne": "वैदेशिक रोजगार विभागले FEIMS मार्फत श्रम स्वीकृति सेवा दिन्छ। आवश्यक कागजात रोजगारी र स्वीकृतिको प्रकारअनुसार फरक हुन्छन्।",
+    "steps": [
+      "Read the department's guidance for your approval type.",
+      "Open FEIMS through the official department website.",
+      "Complete the requirements and monitor the application."
+    ],
+    "url": "https://dofe.gov.np/",
+    "authority": "Department of Foreign Employment"
+  },
+  {
+    "slug": "foreign-jobs",
+    "cat": "jobs",
+    "en": "How can I verify a foreign job offer?",
+    "ne": "वैदेशिक रोजगारीको प्रस्ताव कसरी जाँच्ने?",
+    "alias": "manpower demand foreign job approval fake visa bidesh",
+    "answer": "Use the Department of Foreign Employment's job search and pre-approval search to check recruitment information. Do not pay based only on social media messages.",
+    "answer_ne": "वैदेशिक रोजगार विभागको रोजगारी खोजी र पूर्व स्वीकृति खोजीबाट विवरण जाँच्नुहोस्। सामाजिक सञ्जालको सन्देशकै भरमा रकम नतिर्नुहोस्।",
+    "steps": [
+      "Check the job and pre-approval details.",
+      "Compare the employer, recruiter and written terms.",
+      "Contact the department if details conflict or you suspect fraud."
+    ],
+    "url": "https://dofe.gov.np/services-list/",
+    "authority": "Department of Foreign Employment"
+  },
+  {
+    "slug": "pan",
+    "cat": "money",
+    "en": "How do I register for a personal PAN?",
+    "ne": "व्यक्तिगत प्यान नम्बर कसरी लिने?",
+    "alias": "pan card ppan tax number ird pan banaune",
+    "answer": "The Inland Revenue Department provides personal PAN registration through its taxpayer services. Follow the current registration instructions.",
+    "answer_ne": "आन्तरिक राजस्व विभागको करदाता सेवाबाट व्यक्तिगत प्यान दर्ता गर्न सकिन्छ। हालको दर्ता निर्देशन पालना गर्नुहोस्।",
+    "steps": [
+      "Read the IRD registration guidance.",
+      "Open the taxpayer portal from IRD.",
+      "Complete the required identity verification through the official system."
+    ],
+    "url": "https://ird.gov.np/faq/",
+    "authority": "Inland Revenue Department"
+  },
+  {
+    "slug": "ipo-result",
+    "cat": "money",
+    "en": "How do I check my IPO allotment?",
+    "ne": "आईपीओको नतिजा कसरी हेर्ने?",
+    "alias": "ipo result allotment boid meroshare share paryo",
+    "answer": "CDSC provides an official IPO result service. Check only after allotment has been announced and never share your BOID on unofficial sites.",
+    "answer_ne": "बाँडफाँटपछि सीडीएससीको आधिकारिक आईपीओ नतिजा सेवाबाट जाँच्नुहोस्। अनधिकृत वेबसाइटमा BOID नदिनुहोस्।",
+    "steps": [
+      "Open CDSC and select IPO Result.",
+      "Choose the relevant issue.",
+      "Enter the requested BOID on the official result portal."
+    ],
+    "url": "https://cdsc.com.np/",
+    "authority": "CDS and Clearing Ltd."
+  },
+  {
+    "slug": "meroshare",
+    "cat": "money",
+    "en": "Where do I access Mero Share?",
+    "ne": "मेरो शेयर कसरी खोल्ने?",
+    "alias": "mero share meroshare login demat password my asba",
+    "answer": "Mero Share is a CDSC service for demat account holders. Access the service through CDSC and contact your depository participant for account issues.",
+    "answer_ne": "मेरो शेयर सीडीएससीको सेवा हो। आधिकारिक लिङ्कबाट खोल्नुहोस् र खाता समस्याका लागि आफ्नो निक्षेप सदस्यलाई सम्पर्क गर्नुहोस्।",
+    "steps": [
+      "Open the CDSC website and choose Mero Share.",
+      "Use your own login details on the official service only.",
+      "Contact your DP if activation or recovery is needed."
+    ],
+    "url": "https://cdsc.com.np/?type=meroshare",
+    "authority": "CDS and Clearing Ltd."
+  },
+  {
+    "slug": "exchange-rate",
+    "cat": "money",
+    "en": "Where can I check Nepal's exchange rates?",
+    "ne": "आजको विदेशी विनिमय दर कहाँ हेर्ने?",
+    "alias": "dollar usd npr exchange rate aaj ko rate paisa",
+    "answer": "Nepal Rastra Bank publishes foreign exchange rates. A bank or remittance provider may quote a different transaction rate or fees.",
+    "answer_ne": "नेपाल राष्ट्र बैंकले विदेशी विनिमय दर प्रकाशन गर्छ। बैंक वा रेमिट्यान्सको कारोबार दर र शुल्क फरक हुन सक्छ।",
+    "steps": [
+      "Open the NRB website and select Foreign Exchange Rates.",
+      "Check the date, currency and buy or sell column.",
+      "Confirm the final transaction quote with your provider."
+    ],
+    "url": "https://www.nrb.org.np/",
+    "authority": "Nepal Rastra Bank"
+  },
+  {
+    "slug": "electricity-bill",
+    "cat": "daily",
+    "en": "How can I check my electricity bill?",
+    "ne": "बिजुलीको बिल कसरी हेर्ने?",
+    "alias": "nea electricity bill batti bijuli meter bill payment",
+    "answer": "Nepal Electricity Authority provides a bill lookup entry point. Use your customer information from a previous bill.",
+    "answer_ne": "नेपाल विद्युत प्राधिकरणको बिल जाँच सेवामा पुरानो बिलको ग्राहक विवरण प्रयोग गर्नुहोस्।",
+    "steps": [
+      "Open NEA and select Check Bill.",
+      "Enter the customer details requested there.",
+      "Verify the amount before paying through an authorized channel."
+    ],
+    "url": "https://www.nea.org.np/np",
+    "authority": "Nepal Electricity Authority"
+  },
+  {
+    "slug": "power-outage",
+    "cat": "daily",
+    "en": "Where can I check power outage notices?",
+    "ne": "बिजुली अवरुद्ध भएको सूचना कहाँ हेर्ने?",
+    "alias": "loadshedding batti gayo power cut maintenance",
+    "answer": "NEA provides notices and information for power interruptions and scheduled maintenance. Local distribution offices may have additional updates.",
+    "answer_ne": "विद्युत अवरोध र मर्मतसम्भारको सूचना प्राधिकरण वा स्थानीय वितरण केन्द्रबाट हेर्नुहोस्।",
+    "steps": [
+      "Check NEA notices and FAQ.",
+      "Identify your local distribution center.",
+      "Contact the center for unresolved local outages."
+    ],
+    "url": "https://www.nea.org.np/index.php/en/faq",
+    "authority": "Nepal Electricity Authority"
+  },
+  {
+    "slug": "weather",
+    "cat": "daily",
+    "en": "Where can I check today's weather forecast?",
+    "ne": "आजको मौसम कस्तो छ?",
+    "alias": "weather mausam aaja ko pani rain forecast kathmandu janakpur",
+    "answer": "The Department of Hydrology and Meteorology publishes forecasts and weather warnings. Use the most recent bulletin for your location.",
+    "answer_ne": "जल तथा मौसम विज्ञान विभागको आफ्नो स्थानसँग सम्बन्धित पछिल्लो मौसम पूर्वानुमान र चेतावनी हेर्नुहोस्।",
+    "steps": [
+      "Open the official meteorological forecast division.",
+      "Select the latest city or regional forecast.",
+      "Check warnings before travel or outdoor work."
+    ],
+    "url": "https://dhm.gov.np/mfd/",
+    "authority": "Department of Hydrology and Meteorology"
+  },
+  {
+    "slug": "flood-warning",
+    "cat": "daily",
+    "en": "Where can I find flood warnings?",
+    "ne": "बाढीको चेतावनी कहाँ हेर्ने?",
+    "alias": "flood alert badhi river level monsoon",
+    "answer": "DHM publishes hydrological information and flood forecasts. Follow local authorities' emergency instructions if there is immediate danger.",
+    "answer_ne": "बाढी पूर्वानुमान र नदीको जानकारी जल तथा मौसम विज्ञान विभागबाट हेर्नुहोस्। तत्काल जोखिममा स्थानीय निकायको निर्देशन पालना गर्नुहोस्।",
+    "steps": [
+      "Check the latest flood bulletin and river observations.",
+      "Match the warning to your location.",
+      "Follow local emergency instructions and avoid unsafe crossings."
+    ],
+    "url": "https://www.dhm.gov.np/",
+    "authority": "Department of Hydrology and Meteorology"
+  },
+  {
+    "slug": "health-insurance",
+    "cat": "health",
+    "en": "How do I enroll in health insurance?",
+    "ne": "स्वास्थ्य बीमा कसरी गर्ने?",
+    "alias": "swasthya bima health insurance renewal hospital",
+    "answer": "The Health Insurance Board publishes enrollment and service information. Confirm the latest contribution, eligibility and participating facility details directly.",
+    "answer_ne": "स्वास्थ्य बीमा बोर्डबाट दर्ता, योगदान रकम, योग्यता र सूचीकृत स्वास्थ्य संस्थाको हालको जानकारी लिनुहोस्।",
+    "steps": [
+      "Open the board's official site.",
+      "Check enrollment or renewal guidance and local contact details.",
+      "Confirm the selected service provider and coverage conditions."
+    ],
+    "url": "https://hib.gov.np/",
+    "authority": "Health Insurance Board"
+  },
+  {
+    "slug": "voter-list",
+    "cat": "civic",
+    "en": "How can I check my voter registration?",
+    "ne": "मतदाता नामावली कसरी हेर्ने?",
+    "alias": "voter list matadata namawali election card registration",
+    "answer": "The Election Commission publishes voter registration and voter list services. Use the current portal and instructions for your area.",
+    "answer_ne": "निर्वाचन आयोगको हालको मतदाता नामावली र दर्ता सेवा आफ्नो क्षेत्रअनुसार प्रयोग गर्नुहोस्।",
+    "steps": [
+      "Open the Election Commission website.",
+      "Find the voter list or registration service.",
+      "Check current instructions for corrections or enrollment."
+    ],
+    "url": "https://election.gov.np/",
+    "authority": "Election Commission"
+  },
+  {
+    "slug": "district-office",
+    "cat": "civic",
+    "en": "How do I find my district administration office?",
+    "ne": "जिल्ला प्रशासन कार्यालयको सम्पर्क कसरी खोज्ने?",
+    "alias": "dao cdo jilla prasasan office contact district",
+    "answer": "The Ministry of Home Affairs maintains a directory of district administration and subordinate offices.",
+    "answer_ne": "गृह मन्त्रालयको निर्देशिकाबाट जिल्ला प्रशासन तथा मातहतका कार्यालयको सम्पर्क पत्ता लगाउनुहोस्।",
+    "steps": [
+      "Open the official office directory.",
+      "Find the district or relevant administration office.",
+      "Confirm current service hours and document requirements before visiting."
+    ],
+    "url": "https://moha.gov.np/en/office-directory",
+    "authority": "Ministry of Home Affairs"
+  },
+  {
+    "slug": "gold-price",
+    "cat": "prices",
+    "en": "What is today's gold price in Nepal?",
+    "ne": "आज सुनको भाउ कति छ?",
+    "alias": "sun ko bhau gold rate aaja tola",
+    "answer": "The gold dealers' federation publishes reference prices per tola. Jewellery bills can additionally include making charges and applicable taxes; the buyback price can differ.",
+    "answer_ne": "सुनचाँदी व्यवसायी महासंघले प्रतितोलाको सन्दर्भ मूल्य प्रकाशित गर्छ। गहनाको ज्याला र लागू हुने कर अलग हुन सक्छ।",
+    "steps": [
+      "Check the publication date and gold purity.",
+      "Ask for an itemized bill showing weight, rate and making charges."
+    ],
+    "url": "https://www.fenegosida.org/",
+    "authority": "FENEGOSIDA"
+  },
+  {
+    "slug": "silver-price",
+    "cat": "prices",
+    "en": "Where can I check today's silver price?",
+    "ne": "आज चाँदीको भाउ कहाँ हेर्ने?",
+    "alias": "chandi silver rate tola",
+    "answer": "Use the federation's latest silver reference rate, not an old social media screenshot. Compare the same unit and purity when buying.",
+    "answer_ne": "महासंघको पछिल्लो चाँदीको दर हेर्नुहोस्। किनमेल गर्दा समान एकाइ र शुद्धता तुलना गर्नुहोस्।",
+    "steps": [
+      "Check the date of the rate.",
+      "Confirm the shop's actual buying or selling price."
+    ],
+    "url": "https://www.fenegosida.org/",
+    "authority": "FENEGOSIDA"
+  },
+  {
+    "slug": "fuel-price",
+    "cat": "prices",
+    "en": "What is the petrol and diesel price today?",
+    "ne": "आज पेट्रोल र डिजेलको मूल्य कति छ?",
+    "alias": "petrol diesel fuel price tel bhau",
+    "answer": "Nepal Oil Corporation publishes fuel prices by location; rates can vary with depot area and effective date.",
+    "answer_ne": "नेपाल आयल निगमले स्थान र लागू मितिअनुसार इन्धनको मूल्य प्रकाशित गर्छ।",
+    "steps": [
+      "Select the relevant depot or region in the latest notice.",
+      "Compare the per-litre rate with the pump receipt."
+    ],
+    "url": "https://www.noc.org.np/",
+    "authority": "Nepal Oil Corporation"
+  },
+  {
+    "slug": "lpg-price",
+    "cat": "prices",
+    "en": "How much does a cooking gas cylinder cost?",
+    "ne": "खाना पकाउने ग्यासको मूल्य कति छ?",
+    "alias": "lpg gas cylinder price cooking gas bhau",
+    "answer": "Check Nepal Oil Corporation's latest LPG cylinder price for your area. Delivery or deposit charges are not the same as the refill price.",
+    "answer_ne": "आफ्नो क्षेत्रको ग्यास सिलिन्डरको पछिल्लो मूल्य आयल निगमबाट हेर्नुहोस्। धरौटी र ढुवानी शुल्क रिफिल मूल्यभन्दा अलग हुन्।",
+    "steps": [
+      "Read the current LPG notice.",
+      "Ask for a receipt and distinguish refill from cylinder deposit."
+    ],
+    "url": "https://www.noc.org.np/",
+    "authority": "Nepal Oil Corporation"
+  },
+  {
+    "slug": "vegetable-price",
+    "cat": "prices",
+    "en": "Where can I find today's vegetable prices?",
+    "ne": "आज तरकारीको मूल्य कहाँ हेर्ने?",
+    "alias": "tarkari bhau kalimati tomato onion vegetable",
+    "answer": "AMPIS publishes daily wholesale agricultural prices across markets. A retail shop may charge more because of transport, spoilage and retail costs.",
+    "answer_ne": "कृषि बजार मूल्य प्रणालीले दैनिक थोक मूल्य प्रकाशित गर्छ। ढुवानी र अन्य खर्चले खुद्रा मूल्य फरक हुन सक्छ।",
+    "steps": [
+      "Select the market and commodity.",
+      "Compare price per kilogram and the date rather than different units."
+    ],
+    "url": "https://www.ampis.gov.np/",
+    "authority": "Agriculture Market Price Information System"
+  },
+  {
+    "slug": "market-comparison",
+    "cat": "agriculture",
+    "en": "Which market pays more for my crops?",
+    "ne": "मेरो कृषि उपजको राम्रो मूल्य कुन बजारमा छ?",
+    "alias": "krishi bazar kheti farmer crop price",
+    "answer": "Compare the same commodity across wholesale markets using AMPIS, then subtract transport, commission and spoilage from the selling price.",
+    "answer_ne": "एकै कृषि उपजको विभिन्न थोक बजारमा मूल्य तुलना गरी ढुवानी, कमिसन र नोक्सानी घटाउनुहोस्।",
+    "steps": [
+      "Choose the product and date.",
+      "Calculate net proceeds per kilogram before arranging transport."
+    ],
+    "url": "https://ampis.gov.np/market-wise-comparison",
+    "authority": "AMPIS"
+  },
+  {
+    "slug": "crop-weather",
+    "cat": "agriculture",
+    "en": "How can farmers check weather before planting?",
+    "ne": "खेती गर्नुअघि मौसम कसरी हेर्ने?",
+    "alias": "krishi mausam rain farming forecast",
+    "answer": "Check DHM forecasts and warnings before planting, spraying or harvesting. Local soil moisture and crop stage matter as well as forecast rainfall.",
+    "answer_ne": "रोपाइँ, विषादी छर्कने वा बाली काट्नुअघि मौसम पूर्वानुमान र चेतावनी हेर्नुहोस्। माटोको चिस्यान र बालीको अवस्था पनि विचार गर्नुहोस्।",
+    "steps": [
+      "Review rainfall and wind warnings for your area.",
+      "Consult local agriculture technicians for crop-specific timing."
+    ],
+    "url": "https://www.hydrology.gov.np/",
+    "authority": "DHM"
+  },
+  {
+    "slug": "farm-profit",
+    "cat": "agriculture",
+    "en": "How do I calculate profit from farming?",
+    "ne": "खेतीको नाफा कसरी निकाल्ने?",
+    "alias": "krishi profit cost kheti nafa",
+    "answer": "Farm profit is sales revenue minus seeds, fertilizer, labour, irrigation, transport, rent and other costs. Include unsold produce and household labour when comparing alternatives.",
+    "answer_ne": "कृषि नाफा निकाल्न बिक्री आम्दानीबाट बीउ, मल, श्रम, सिँचाइ, ढुवानी, भाडा र अन्य खर्च घटाउनुहोस्।",
+    "steps": [
+      "Record the quantity sold and actual price.",
+      "Divide total cost by saleable kilograms to estimate the break-even price."
+    ],
+    "url": "https://www.ampis.gov.np/",
+    "authority": "AMPIS price reference"
+  },
+  {
+    "slug": "ntc-data",
+    "cat": "digital",
+    "en": "How do I check Nepal Telecom data and balance?",
+    "ne": "नेपाल टेलिकमको ब्यालेन्स र डाटा कसरी हेर्ने?",
+    "alias": "ntc namaste balance data pack check",
+    "answer": "Nepal Telecom provides account and package checks through its own services. The correct code or menu can depend on the subscribed service.",
+    "answer_ne": "नेपाल टेलिकमले आफ्नै सेवामार्फत ब्यालेन्स र प्याकेज हेर्ने सुविधा दिन्छ। सेवा अनुसार कोड वा मेनु फरक हुन सक्छ।",
+    "steps": [
+      "Use the official FAQ or app for your SIM.",
+      "Check expiry and remaining data before purchasing another pack."
+    ],
+    "url": "https://www.ntc.net.np/faq",
+    "authority": "Nepal Telecom"
+  },
+  {
+    "slug": "ncell-data",
+    "cat": "digital",
+    "en": "How do I choose an Ncell data pack?",
+    "ne": "एनसेलको डाटा प्याक कसरी छान्ने?",
+    "alias": "ncell data internet pack recharge",
+    "answer": "Compare data allowance, validity, speed restrictions and price rather than the price alone. Ncell lists current packages on its own website.",
+    "answer_ne": "मूल्य मात्र होइन, डाटा मात्रा, अवधि र गति सीमा पनि तुलना गर्नुहोस्। एनसेलको वेबसाइटमा हालका प्याकेज छन्।",
+    "steps": [
+      "Select your usage period and data needs.",
+      "Check renewal terms and confirmation before activating."
+    ],
+    "url": "https://www.ncell.com.np/en/individual/packs-and-plans",
+    "authority": "Ncell"
+  },
+  {
+    "slug": "mobile-internet",
+    "cat": "digital",
+    "en": "Why is my mobile internet not working?",
+    "ne": "मोबाइल इन्टरनेट किन चलेन?",
+    "alias": "mobile data internet slow ntc ncell",
+    "answer": "Common causes include an expired pack, incorrect SIM selection, weak coverage, airplane mode or incorrect network settings. Test one cause at a time.",
+    "answer_ne": "डाटा प्याक सकिनु, गलत सिम छनोट, कमजोर नेटवर्क वा सेटिङको समस्या कारण हुन सक्छ। एकपटकमा एउटा कारण जाँच्नुहोस्।",
+    "steps": [
+      "Check data balance and restart the phone.",
+      "Try another location and contact the operator if the issue continues."
+    ],
+    "url": "https://www.ntc.net.np/faq",
+    "authority": "Nepal Telecom support"
+  },
+  {
+    "slug": "cyber-fraud",
+    "cat": "digital",
+    "en": "What should I do after online payment fraud?",
+    "ne": "अनलाइन ठगी भए के गर्ने?",
+    "alias": "online fraud scam esewa khalti bank otp cyber",
+    "answer": "Contact your bank or wallet immediately to secure the account and request transaction review. Preserve transaction IDs, messages and screenshots; report to Nepal Police.",
+    "answer_ne": "खाता सुरक्षित गर्न तुरुन्त बैंक वा वालेटलाई सम्पर्क गर्नुहोस्। कारोबार नम्बर र प्रमाण सुरक्षित गरी प्रहरीमा उजुरी गर्नुहोस्।",
+    "steps": [
+      "Do not pay anyone promising to recover the money.",
+      "Use the Cyber Bureau complaint process; report urgent threats to police."
+    ],
+    "url": "https://cyberbureau.nepalpolice.gov.np/report-cyber-crime/",
+    "authority": "Nepal Police Cyber Bureau"
+  },
+  {
+    "slug": "account-hacked",
+    "cat": "digital",
+    "en": "What if my Facebook or email account is hacked?",
+    "ne": "फेसबुक वा इमेल ह्याक भए के गर्ने?",
+    "alias": "facebook hacked account email password cyber",
+    "answer": "Use the service's official recovery page from a trusted device, change compromised passwords, end unfamiliar sessions and enable two-factor authentication.",
+    "answer_ne": "विश्वसनीय उपकरणबाट सेवाको आधिकारिक रिकभरी प्रयोग गरी पासवर्ड फेर्नुहोस्, अपरिचित लगइन हटाउनुहोस् र दुई तहको सुरक्षा राख्नुहोस्।",
+    "steps": [
+      "Warn contacts not to trust requests for money.",
+      "Preserve evidence and report impersonation or threats to police."
+    ],
+    "url": "https://cyberbureau.nepalpolice.gov.np/report-cyber-crime/",
+    "authority": "Nepal Police Cyber Bureau"
+  },
+  {
+    "slug": "otp-safety",
+    "cat": "digital",
+    "en": "Is it safe to share an OTP with a bank caller?",
+    "ne": "बैंकको फोनमा ओटीपी दिन मिल्छ?",
+    "alias": "otp pin scam banking phishing",
+    "answer": "Do not disclose an OTP, PIN or password to callers or chat contacts. If someone claims to be your bank, end the call and contact the bank using its published number.",
+    "answer_ne": "फोन वा च्याटमा ओटीपी, पिन वा पासवर्ड नदिनुहोस्। बैंकबाट फोन आएको दाबी भए फोन काटेर आधिकारिक नम्बरमा सम्पर्क गर्नुहोस्।",
+    "steps": [
+      "Reject unexpected payment requests.",
+      "If you shared a code, immediately contact your provider to secure the account."
+    ],
+    "url": "https://cyberbureau.nepalpolice.gov.np/report-cyber-crime/",
+    "authority": "Nepal Police Cyber Bureau"
+  },
+  {
+    "slug": "nepse-index",
+    "cat": "money",
+    "en": "Where can I see today's NEPSE index?",
+    "ne": "आज नेप्से सूचकांक कहाँ हेर्ने?",
+    "alias": "nepse share market index live bazar",
+    "answer": "Check Nepal Stock Exchange's market information for the latest available index and trading date. An index is a market measure, not the return of every stock.",
+    "answer_ne": "नेपाल स्टक एक्सचेन्जमा पछिल्लो सूचकांक र कारोबार मिति हेर्नुहोस्। सूचकांक सबै सेयरको व्यक्तिगत प्रतिफल होइन।",
+    "steps": [
+      "Confirm whether the displayed quote is live or closing data.",
+      "Compare percentage changes over the same time period."
+    ],
+    "url": "https://www.nepalstock.com/",
+    "authority": "Nepal Stock Exchange"
+  },
+  {
+    "slug": "ipo-apply",
+    "cat": "money",
+    "en": "How do I apply for an IPO through Mero Share?",
+    "ne": "मेरो सेयरबाट आईपीओ कसरी भर्ने?",
+    "alias": "ipo apply meroshare crn asba",
+    "answer": "A typical C-ASBA application uses a linked bank account, Demat account, CRN and Mero Share access. Apply only during the issue's published application period.",
+    "answer_ne": "सामान्य C-ASBA आवेदनका लागि बैंक खाता, डिम्याट, सीआरएन र मेरो सेयर चाहिन्छ। प्रकाशित अवधिमा मात्र आवेदन दिनुहोस्।",
+    "steps": [
+      "Read the issue notice and eligibility.",
+      "Log into official Mero Share, use My ASBA, review the application and submit."
+    ],
+    "url": "https://meroshare.cdsc.com.np/",
+    "authority": "CDSC Mero Share"
+  },
+  {
+    "slug": "demat",
+    "cat": "money",
+    "en": "What is a Demat account?",
+    "ne": "डिम्याट खाता भनेको के हो?",
+    "alias": "demat boid share account dp",
+    "answer": "A Demat account records securities electronically. A bank account holds cash, Mero Share provides related online services, and a broker account is separate for trading.",
+    "answer_ne": "डिम्याट खातामा धितोपत्र विद्युतीय रूपमा राखिन्छ। बैंक खातामा पैसा रहन्छ, मेरो सेयर अनलाइन सेवा हो र कारोबारका लागि ब्रोकर खाता अलग हुन्छ।",
+    "steps": [
+      "Choose a licensed depository participant.",
+      "Compare opening and renewal charges and complete KYC."
+    ],
+    "url": "https://cdsc.com.np/",
+    "authority": "CDS and Clearing Limited"
+  },
+  {
+    "slug": "bank-interest",
+    "cat": "money",
+    "en": "How do I compare bank deposit interest rates?",
+    "ne": "बैंकको ब्याजदर कसरी तुलना गर्ने?",
+    "alias": "bank fd fixed deposit saving byaj dar",
+    "answer": "Compare annual interest, term, early withdrawal rules, tax treatment and deposit protection eligibility. Higher headline interest alone does not establish suitability.",
+    "answer_ne": "वार्षिक ब्याज, अवधि, समयअघि झिक्ने नियम, कर र निक्षेप सुरक्षाको योग्यता तुलना गर्नुहोस्।",
+    "steps": [
+      "Verify that the institution is regulated.",
+      "Calculate net interest after applicable deductions."
+    ],
+    "url": "https://www.nrb.org.np/",
+    "authority": "Nepal Rastra Bank"
+  },
+  {
+    "slug": "loan-emi",
+    "cat": "money",
+    "en": "How is a loan EMI calculated?",
+    "ne": "ऋणको मासिक किस्ता कसरी निकाल्ने?",
+    "alias": "loan emi kista interest calculator",
+    "answer": "An equal monthly installment repays interest and principal over the loan term. With reducing-balance interest, the interest portion generally falls as principal is repaid.",
+    "answer_ne": "समान मासिक किस्तामा साँवा र ब्याज तिरिन्छ। घट्दो मौज्दातको ब्याजमा साँवा घट्दै जाँदा ब्याजको हिस्सा पनि सामान्यतया घट्छ।",
+    "steps": [
+      "Use the website's EMI calculator for an estimate.",
+      "Ask the lender about variable rates, fees and prepayment conditions."
+    ],
+    "url": "https://www.nrb.org.np/",
+    "authority": "NRB regulatory reference"
+  },
+  {
+    "slug": "remittance",
+    "cat": "money",
+    "en": "How can I compare remittance charges?",
+    "ne": "विदेशबाट पैसा पठाउँदा शुल्क कसरी तुलना गर्ने?",
+    "alias": "remittance bidesh paisa transfer exchange",
+    "answer": "Compare the final NPR amount received after transfer fees and exchange-rate margins. Use an authorized bank or remittance provider rather than informal channels.",
+    "answer_ne": "शुल्क र विनिमय दरको अन्तरपछि प्राप्त हुने नेपाली रुपैयाँ तुलना गर्नुहोस्। आधिकारिक बैंक वा रेमिट्यान्स सेवा प्रयोग गर्नुहोस्।",
+    "steps": [
+      "Request the exact recipient amount for the same sending amount.",
+      "Save receipts and tracking information."
+    ],
+    "url": "https://www.nrb.org.np/",
+    "authority": "Nepal Rastra Bank"
+  },
+  {
+    "slug": "budget",
+    "cat": "money",
+    "en": "How can I make a monthly household budget?",
+    "ne": "घरको मासिक बजेट कसरी बनाउने?",
+    "alias": "ghar kharcha budget saving income",
+    "answer": "Subtract essential expenses, debt payments and irregular expense reserves from net monthly income. Allocate the remainder to savings and discretionary spending.",
+    "answer_ne": "मासिक खुद आम्दानीबाट आवश्यक खर्च, ऋणको किस्ता र अनियमित खर्चको जोहो घटाउनुहोस्। बाँकी रकम बचत र इच्छाअनुसार खर्चमा छुट्याउनुहोस्।",
+    "steps": [
+      "Track actual spending for one month.",
+      "Use the budget calculator and revise amounts each month."
+    ],
+    "url": "https://www.nrb.org.np/",
+    "authority": "NRB financial information reference"
+  },
+  {
+    "slug": "income-tax",
+    "cat": "money",
+    "en": "Where do I check current salary tax rules?",
+    "ne": "तलबको आयकर नियम कहाँ हेर्ने?",
+    "alias": "salary tax income tax tds kar slab",
+    "answer": "Salary tax depends on the applicable fiscal year, taxable income, filing status and eligible deductions. Gross salary alone does not determine the final tax.",
+    "answer_ne": "तलबको कर आर्थिक वर्ष, करयोग्य आय, दाखिला अवस्था र मान्य कटौतीमा निर्भर हुन्छ। कुल तलब मात्रले कर निर्धारण हुँदैन।",
+    "steps": [
+      "Read current IRD income tax information.",
+      "Compare payroll withholding with your annual taxable income."
+    ],
+    "url": "https://ird.gov.np/",
+    "authority": "Inland Revenue Department"
+  },
+  {
+    "slug": "medical-entrance",
+    "cat": "education",
+    "en": "Where are medical entrance exam notices published?",
+    "ne": "चिकित्सा प्रवेश परीक्षाको सूचना कहाँ हेर्ने?",
+    "alias": "mec cee mbbs bds nursing entrance",
+    "answer": "The Medical Education Commission publishes entrance, eligibility and admission notices. Verify the exact examination cycle and program rather than relying on a coaching page.",
+    "answer_ne": "चिकित्सा शिक्षा आयोगले प्रवेश परीक्षा, योग्यता र भर्नाको सूचना प्रकाशित गर्छ। परीक्षा चक्र र कार्यक्रम मिलाएर हेर्नुहोस्।",
+    "steps": [
+      "Read the current notice and syllabus.",
+      "Follow the official application and matching instructions."
+    ],
+    "url": "https://mec.gov.np/",
+    "authority": "Medical Education Commission"
+  },
+  {
+    "slug": "ctevt",
+    "cat": "education",
+    "en": "Where do I find CTEVT courses and admission notices?",
+    "ne": "सीटीईभीटीको कोर्स र भर्ना सूचना कहाँ हेर्ने?",
+    "alias": "ctevt diploma technical training scholarship",
+    "answer": "CTEVT provides technical and vocational education information. Compare qualification level, accreditation, training location, practical component and fees.",
+    "answer_ne": "CTEVT ले प्राविधिक तथा व्यावसायिक शिक्षाको जानकारी दिन्छ। तह, मान्यता, स्थान, प्रयोगात्मक अभ्यास र शुल्क तुलना गर्नुहोस्।",
+    "steps": [
+      "Find the current admission notice and affiliated institutions.",
+      "Check eligibility and scholarship rules before paying."
+    ],
+    "url": "https://ctevt.org.np/",
+    "authority": "CTEVT"
+  },
+  {
+    "slug": "degree-equivalence",
+    "cat": "education",
+    "en": "How do I get foreign degree equivalence?",
+    "ne": "विदेशी शैक्षिक उपाधिको समकक्षता कसरी लिने?",
+    "alias": "equivalence degree foreign samakakshata",
+    "answer": "The UGC equivalence portal provides a route for recognition of foreign academic qualifications. Confirm the competent authority for your qualification and profession.",
+    "answer_ne": "विदेशी शैक्षिक योग्यताको मान्यताका लागि UGC को समकक्षता पोर्टल हेर्नुहोस्। आफ्नो उपाधि र पेशाका लागि सम्बन्धित निकाय पुष्टि गर्नुहोस्।",
+    "steps": [
+      "Read eligibility and document requirements.",
+      "Submit through the applicable official system and track the application."
+    ],
+    "url": "https://ugcequivalence.edu.np/",
+    "authority": "University Grants Commission"
+  },
+  {
+    "slug": "scholarships",
+    "cat": "education",
+    "en": "How can I find scholarships for higher study?",
+    "ne": "उच्च शिक्षाका छात्रवृत्ति कसरी खोज्ने?",
+    "alias": "scholarship chhatrabritti study financial aid",
+    "answer": "Start with the ministry, university or scholarship provider. Compare tuition coverage, living support, eligibility, deadlines and obligations.",
+    "answer_ne": "मन्त्रालय, विश्वविद्यालय वा छात्रवृत्ति दिने संस्थाबाट सुरु गर्नुहोस्। शुल्क, जीवनयापन सहयोग, योग्यता, समयसीमा र सर्त तुलना गर्नुहोस्।",
+    "steps": [
+      "Prepare transcripts and supporting documents early.",
+      "Verify each notice on the institution's own website."
+    ],
+    "url": "https://moest.gov.np/",
+    "authority": "Ministry of Education, Science and Technology"
+  },
+  {
+    "slug": "exam-recheck",
+    "cat": "education",
+    "en": "What if my exam marks look incorrect?",
+    "ne": "परीक्षाको अंक गलत जस्तो लागे के गर्ने?",
+    "alias": "retotal recheck result marks correction neb",
+    "answer": "Boards may offer re-totaling, review or correction procedures, with specific deadlines. These are not automatically the same as re-marking an answer script.",
+    "answer_ne": "परीक्षा बोर्डले पुनर्योग, समीक्षा वा सच्याउने प्रक्रिया तोक्न सक्छ। पुनर्योग र उत्तरपुस्तिका पुनर्मूल्यांकन एउटै होइनन्।",
+    "steps": [
+      "Save your result and exam details.",
+      "Read the board's current notice before the deadline."
+    ],
+    "url": "https://neb.gov.np/",
+    "authority": "National Examination Board"
+  },
+  {
+    "slug": "loksewa-syllabus",
+    "cat": "jobs",
+    "en": "How can I find the correct Lok Sewa syllabus?",
+    "ne": "लोक सेवाको सही पाठ्यक्रम कसरी हेर्ने?",
+    "alias": "psc loksewa syllabus exam tayari",
+    "answer": "Choose the syllabus matching service, group, level and examination type. A syllabus for a different service can lead to incorrect preparation.",
+    "answer_ne": "सेवा, समूह, तह र परीक्षाको प्रकार मिल्ने पाठ्यक्रम छान्नुहोस्। फरक सेवाको पाठ्यक्रमले तयारी गलत हुन सक्छ।",
+    "steps": [
+      "Read the vacancy reference number and exam scheme.",
+      "Download the current syllabus and plan practice around weighted sections."
+    ],
+    "url": "https://psc.gov.np/",
+    "authority": "Public Service Commission"
+  },
+  {
+    "slug": "job-scam",
+    "cat": "jobs",
+    "en": "How do I spot a fake job advertisement?",
+    "ne": "नक्कली जागिरको विज्ञापन कसरी चिन्ने?",
+    "alias": "job scam vacancy fake offer work",
+    "answer": "Warning signs include advance payments to personal accounts, unrealistic salary promises, pressure to act immediately and requests for passwords or OTPs.",
+    "answer_ne": "व्यक्तिगत खातामा अग्रिम पैसा, अस्वाभाविक तलब, तुरुन्त निर्णय गर्न दबाब र ओटीपी माग्नु चेतावनी हुन्।",
+    "steps": [
+      "Verify the company independently and request written terms.",
+      "Report financial fraud through the official complaint route."
+    ],
+    "url": "https://cyberbureau.nepalpolice.gov.np/report-cyber-crime/",
+    "authority": "Nepal Police Cyber Bureau"
+  },
+  {
+    "slug": "foreign-contract",
+    "cat": "jobs",
+    "en": "What should I check before accepting a foreign job?",
+    "ne": "वैदेशिक रोजगारीको सम्झौता गर्दा के जाँच्ने?",
+    "alias": "bidesh employment contract salary visa manpower",
+    "answer": "Compare employer, job role, pay, hours, accommodation, insurance and deductions against the approved offer. Keep copies of all signed documents.",
+    "answer_ne": "स्वीकृत प्रस्तावसँग रोजगारदाता, काम, तलब, समय, आवास, बीमा र कटौती मिलाउनुहोस्। हस्ताक्षर गरेका कागजातको प्रतिलिपि राख्नुहोस्।",
+    "steps": [
+      "Verify recruitment and approval through DOFE.",
+      "Do not sign blank papers or pay without an official receipt."
+    ],
+    "url": "https://dofe.gov.np/",
+    "authority": "Department of Foreign Employment"
+  },
+  {
+    "slug": "social-security",
+    "cat": "jobs",
+    "en": "Where can workers check Social Security Fund information?",
+    "ne": "सामाजिक सुरक्षा कोषको जानकारी कहाँ हेर्ने?",
+    "alias": "ssf samajik suraksha kosh contribution",
+    "answer": "The Social Security Fund publishes contribution and benefit information. Eligibility and benefits can differ by scheme and contribution history.",
+    "answer_ne": "सामाजिक सुरक्षा कोषले योगदान र सुविधाको जानकारी प्रकाशित गर्छ। योजना र योगदान इतिहासअनुसार सुविधा फरक हुन सक्छ।",
+    "steps": [
+      "Check your registration and contribution records.",
+      "Read the current benefit and claim rules for your scheme."
+    ],
+    "url": "https://ssf.gov.np/",
+    "authority": "Social Security Fund"
+  },
+  {
+    "slug": "emergency",
+    "cat": "health",
+    "en": "What numbers can I call in an emergency in Nepal?",
+    "ne": "नेपालमा आपतकालीन फोन नम्बर के हुन्?",
+    "alias": "emergency police ambulance fire 100 101 102",
+    "answer": "Call 100 for police, 101 for fire or 102 for ambulance support. Coverage can vary; if unavailable, contact the nearest hospital, local police or municipality immediately.",
+    "answer_ne": "प्रहरीका लागि १००, दमकलका लागि १०१ र एम्बुलेन्स सहयोगका लागि १०२ मा फोन गर्नुहोस्। सेवा नपुगे नजिकको अस्पताल, प्रहरी वा पालिकालाई सम्पर्क गर्नुहोस्।",
+    "steps": [
+      "Give your location, landmarks and the nature of the emergency.",
+      "Do not delay emergency care while searching online."
+    ],
+    "url": "https://www.ncell.com.np/en/individual/emergency-services-information",
+    "authority": "Emergency service directory"
+  },
+  {
+    "slug": "dengue",
+    "cat": "health",
+    "en": "How can I reduce dengue risk?",
+    "ne": "डेंगुबाट कसरी जोगिने?",
+    "alias": "dengue machhar fever prevention",
+    "answer": "Prevent mosquito bites using repellent, protective clothing and screens; empty standing water regularly. Fever with severe abdominal pain, persistent vomiting or bleeding needs urgent medical assessment.",
+    "answer_ne": "झुल, शरीर ढाक्ने कपडा र रिपेलेन्ट प्रयोग गर्नुहोस् तथा जमेको पानी हटाउनुहोस्। ज्वरोसँगै कडा पेट दुखाइ, लगातार बान्ता वा रक्तस्राव भए तुरुन्त उपचार लिनुहोस्।",
+    "steps": [
+      "Remove water from containers and tyres.",
+      "Seek clinical advice for fever; avoid self-medicating with aspirin or ibuprofen if dengue is suspected."
+    ],
+    "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+    "authority": "WHO"
+  },
+  {
+    "slug": "oral-rehydration",
+    "cat": "health",
+    "en": "What can I do about diarrhea and dehydration?",
+    "ne": "झाडापखाला र जलवियोजन हुँदा के गर्ने?",
+    "alias": "diarrhea loose motion jhada pakhala ors",
+    "answer": "Oral rehydration solution can replace lost fluids and salts. Prepare a commercial ORS packet using the exact clean-water volume on the label; seek urgent care for severe dehydration, blood in stool or inability to drink.",
+    "answer_ne": "जीवनजलले हराएको पानी र लवण पूर्ति गर्न मद्दत गर्छ। प्याकेटमा लेखिएको सफा पानीको मात्रामा घोल्नुहोस्। गम्भीर जलवियोजन, दिसामा रगत वा पिउन नसक्ने भए तुरुन्त उपचार लिनुहोस्।",
+    "steps": [
+      "Offer frequent small sips and continue appropriate feeding.",
+      "Seek medical advice promptly for infants or worsening symptoms."
+    ],
+    "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+    "authority": "WHO"
+  },
+  {
+    "slug": "vaccination",
+    "cat": "health",
+    "en": "Where do I check childhood vaccination schedules?",
+    "ne": "बालबालिकाको खोप तालिका कहाँ हेर्ने?",
+    "alias": "khop vaccination baby immunization",
+    "answer": "Ask your local health post for the current national immunization schedule. A child's age and documented prior doses determine what is due.",
+    "answer_ne": "हालको राष्ट्रिय खोप तालिका स्थानीय स्वास्थ्य चौकीमा सोध्नुहोस्। उमेर र पहिले लगाएका खोपअनुसार बाँकी खोप निर्धारण हुन्छ।",
+    "steps": [
+      "Bring the child's vaccination card to the health worker.",
+      "Ask about catch-up doses if any were missed."
+    ],
+    "url": "https://mohp.gov.np/",
+    "authority": "Ministry of Health and Population"
+  },
+  {
+    "slug": "antibiotics",
+    "cat": "health",
+    "en": "Should I take antibiotics for a common cold?",
+    "ne": "रुघाखोकीमा एन्टिबायोटिक खानुपर्छ?",
+    "alias": "cold cough antibiotic ruga khoki",
+    "answer": "Antibiotics treat certain bacterial infections, not ordinary viral colds. Unnecessary use can cause side effects and antimicrobial resistance.",
+    "answer_ne": "एन्टिबायोटिक केही ब्याक्टेरियाजन्य संक्रमणका लागि हो, सामान्य भाइरल रुघाखोकीका लागि होइन। अनावश्यक प्रयोगले असर र औषधि प्रतिरोध बढाउँछ।",
+    "steps": [
+      "Do not use leftover or someone else's antibiotics.",
+      "Consult a clinician for severe, persistent or worsening symptoms."
+    ],
+    "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+    "authority": "WHO"
+  },
+  {
+    "slug": "road-status",
+    "cat": "transport",
+    "en": "Is my highway open today?",
+    "ne": "आज राजमार्ग खुला छ कि छैन?",
+    "alias": "road highway blocked landslide bato khula",
+    "answer": "The Department of Roads publishes highway disruption information. Reports can lag actual conditions; no listed closure is not proof that travel is safe.",
+    "answer_ne": "सडक विभागले राजमार्ग अवरोधको जानकारी दिन्छ। विवरण ढिलो हुन सक्छ, अवरोध सूचीमा नहुनु सुरक्षित यात्रा भएको प्रमाण होइन।",
+    "steps": [
+      "Check the route and update time.",
+      "Confirm with local traffic police or your transport operator before departure."
+    ],
+    "url": "https://dor.gov.np/home/page/highway-traffic-updates",
+    "authority": "Department of Roads"
+  },
+  {
+    "slug": "flight-status",
+    "cat": "travel",
+    "en": "How can I check whether my flight is delayed?",
+    "ne": "उडान ढिलो भयो कि भएन कसरी हेर्ने?",
+    "alias": "flight status delay airport domestic international",
+    "answer": "Use your airline's flight status and airport information. Flight number, date and airport matter; weather and operational changes may alter the schedule.",
+    "answer_ne": "एयरलाइनको उडान अवस्था र विमानस्थलको जानकारी हेर्नुहोस्। उडान नम्बर, मिति र विमानस्थल मिलाउनुहोस्।",
+    "steps": [
+      "Check with the carrier before leaving for the airport.",
+      "Keep booking and contact information available for notifications."
+    ],
+    "url": "https://www.tiairport.com.np/",
+    "authority": "Tribhuvan International Airport"
+  },
+  {
+    "slug": "trekking-permits",
+    "cat": "travel",
+    "en": "Which permits do I need for trekking in Nepal?",
+    "ne": "नेपालमा पदयात्राका लागि कुन अनुमति चाहिन्छ?",
+    "alias": "trek trekking permit tims guide annapurna everest",
+    "answer": "Permit and guide requirements depend on route, protected area and traveler category. Nepal Tourism Board lists TIMS requirements for specified areas.",
+    "answer_ne": "मार्ग, संरक्षित क्षेत्र र यात्रुको वर्गअनुसार अनुमति र गाइड नियम फरक हुन्छन्। नेपाल पर्यटन बोर्डले तोकिएका क्षेत्रको TIMS नियम दिन्छ।",
+    "steps": [
+      "Identify the exact route and nationality category.",
+      "Check current local, conservation and restricted-area requirements."
+    ],
+    "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+    "authority": "Nepal Tourism Board"
+  },
+  {
+    "slug": "altitude",
+    "cat": "travel",
+    "en": "How can I reduce altitude sickness risk?",
+    "ne": "उचाइको बिरामीबाट कसरी जोगिने?",
+    "alias": "altitude mountain sickness trekking lekh",
+    "answer": "Ascend gradually and allow time for acclimatization. Do not continue ascending with altitude illness symptoms; confusion, difficulty walking or breathlessness at rest require urgent descent and medical help.",
+    "answer_ne": "बिस्तारै उकालो लाग्नुहोस् र शरीरलाई उचाइसँग अभ्यस्त हुन समय दिनुहोस्। लक्षण हुँदा थप माथि नजानुहोस्। भ्रम, हिँड्न गाह्रो वा आराममै सास फेर्न गाह्रो भए तुरुन्त तल झरेर उपचार लिनुहोस्।",
+    "steps": [
+      "Plan rest days and an emergency evacuation option.",
+      "Check medical guidance before high-altitude travel."
+    ],
+    "url": "https://wwwnc.cdc.gov/travel/yellowbook/2026/environmental-hazards-risks/high-altitude-travel-and-altitude-illness",
+    "authority": "CDC travel health"
+  },
+  {
+    "slug": "visa-nepal",
+    "cat": "travel",
+    "en": "Where can visitors check Nepal visa rules?",
+    "ne": "नेपाल आउने विदेशीले भिसा नियम कहाँ हेर्ने?",
+    "alias": "nepal visa arrival tourist immigration",
+    "answer": "Visa requirements depend on nationality, purpose and duration of stay. Tourist visa conditions are different from permission to work.",
+    "answer_ne": "राष्ट्रियता, उद्देश्य र बसाइ अवधिअनुसार भिसा नियम फरक हुन्छन्। पर्यटक भिसा र काम गर्ने अनुमति अलग हुन्।",
+    "steps": [
+      "Check Immigration's current visa category information.",
+      "Confirm entry and extension conditions before travel."
+    ],
+    "url": "https://immigration.gov.np/visa-information",
+    "authority": "Department of Immigration"
+  },
+  {
+    "slug": "cricket-score",
+    "cat": "sports",
+    "en": "Where can I check Nepal cricket scores and fixtures?",
+    "ne": "नेपाल क्रिकेटको स्कोर र खेल तालिका कहाँ हेर्ने?",
+    "alias": "nepal cricket live score match can icc schedule",
+    "answer": "Use the ICC fixtures and results for covered international matches and the Cricket Association of Nepal for domestic and team announcements. Match coverage varies by competition.",
+    "answer_ne": "अन्तर्राष्ट्रिय खेलका लागि ICC को तालिका र नतिजा तथा घरेलु खेलका लागि नेपाल क्रिकेट संघको सूचना हेर्नुहोस्। प्रतियोगिताअनुसार प्रसारण फरक हुन्छ।",
+    "steps": [
+      "Confirm the tournament and match date.",
+      "Open the scorecard for the correct team and format."
+    ],
+    "url": "https://www.icc-cricket.com/fixtures-results",
+    "authority": "International Cricket Council"
+  },
+  {
+    "slug": "football",
+    "cat": "sports",
+    "en": "Where can I find Nepal football fixtures and results?",
+    "ne": "नेपाल फुटबलको खेल तालिका र नतिजा कहाँ हेर्ने?",
+    "alias": "football nepal anfa fixture score",
+    "answer": "ANFA publishes national and domestic football announcements. For international matches, also consult the competition organizer; kickoff times may change.",
+    "answer_ne": "एन्फाले राष्ट्रिय र घरेलु फुटबल सूचना प्रकाशित गर्छ। अन्तर्राष्ट्रिय खेलका लागि आयोजकको सूचना पनि हेर्नुहोस्।",
+    "steps": [
+      "Check the competition and team category.",
+      "Confirm the kickoff time and venue in the latest announcement."
+    ],
+    "url": "https://the-anfa.com/",
+    "authority": "All Nepal Football Association"
+  },
+  {
+    "slug": "live-stream",
+    "cat": "sports",
+    "en": "How can I find a legal sports livestream?",
+    "ne": "खेलको कानुनी प्रत्यक्ष प्रसारण कहाँ हेर्ने?",
+    "alias": "live cricket football stream broadcast",
+    "answer": "Broadcast rights depend on competition and country. Check the organizer's current broadcast announcement rather than trusting links that demand unrelated app installs or payment details.",
+    "answer_ne": "प्रसारण अधिकार प्रतियोगिता र देशअनुसार फरक हुन्छ। अनावश्यक एप वा भुक्तानी विवरण माग्ने लिंकको साटो आयोजकको सूचना हेर्नुहोस्।",
+    "steps": [
+      "Find the match's official broadcaster list.",
+      "Use authorized services and avoid suspicious download links."
+    ],
+    "url": "https://www.icc-cricket.com/",
+    "authority": "ICC for cricket broadcasts"
+  },
+  {
+    "slug": "earthquake",
+    "cat": "safety",
+    "en": "What should I do during an earthquake?",
+    "ne": "भूकम्प आउँदा के गर्ने?",
+    "alias": "bhukampa earthquake safety drop cover hold",
+    "answer": "During shaking indoors, drop, cover under sturdy furniture if possible, and hold on. Stay away from windows; do not rush to stairs or lifts during shaking.",
+    "answer_ne": "घरभित्र कम्पन हुँदा होचिनुहोस्, सम्भव भए बलियो टेबलमुनि ओत लाग्नुहोस् र समातेर बस्नुहोस्। झ्यालबाट टाढा रहनुहोस्। कम्पन हुँदा सिँढी वा लिफ्टतिर नदौडनुहोस्।",
+    "steps": [
+      "After shaking stops, move to a safer location if the building is damaged.",
+      "Expect aftershocks and follow official emergency instructions."
+    ],
+    "url": "https://bipadportal.gov.np/",
+    "authority": "BIPAD disaster information"
+  },
+  {
+    "slug": "flood-safety",
+    "cat": "safety",
+    "en": "What should I do if flooding is expected?",
+    "ne": "बाढी आउने सम्भावना भए के गर्ने?",
+    "alias": "badhi flood river safety warning",
+    "answer": "Move to higher ground when advised and never walk or drive through floodwater. Keep essential medicines and important documents ready for evacuation.",
+    "answer_ne": "चेतावनी आए अग्लो सुरक्षित स्थानमा जानुहोस् र बाढीको पानीमा हिँड्ने वा गाडी चलाउने नगर्नुहोस्। आवश्यक औषधि र कागजात तयार राख्नुहोस्।",
+    "steps": [
+      "Monitor local warnings and river information.",
+      "Follow evacuation instructions; call emergency services if trapped."
+    ],
+    "url": "https://www.hydrology.gov.np/",
+    "authority": "Department of Hydrology and Meteorology"
+  },
+  {
+    "slug": "water-safety",
+    "cat": "safety",
+    "en": "How can I make drinking water safer at home?",
+    "ne": "घरमा खानेपानी कसरी सुरक्षित बनाउने?",
+    "alias": "pani drinking water boil safe",
+    "answer": "Use a safe supply when available. Boiling clear water at a rolling boil for one minute helps kill pathogens; it does not remove chemical contamination. Store treated water covered.",
+    "answer_ne": "सुरक्षित स्रोतको पानी प्रयोग गर्नुहोस्। सफा देखिने पानी एक मिनेट उमाल्दा रोगाणु घट्छन्, तर रासायनिक प्रदूषण हट्दैन। उपचार गरेको पानी छोपेर राख्नुहोस्।",
+    "steps": [
+      "Use clean containers and avoid dipping dirty cups into stored water.",
+      "Follow local advisories if chemical contamination is suspected."
+    ],
+    "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water",
+    "authority": "WHO"
+  },
+  {
+    "slug": "consumer-complaint",
+    "cat": "civic",
+    "en": "Where can I complain about unfair shop prices or defective goods?",
+    "ne": "महँगो वा खराब सामानबारे कहाँ उजुरी गर्ने?",
+    "alias": "consumer complaint bill overprice upabhokta",
+    "answer": "Keep the receipt, packaging, date and evidence of the issue. First request a clear remedy from the seller, then contact the relevant consumer protection authority if unresolved.",
+    "answer_ne": "बिल, प्याकेट, मिति र समस्या प्रमाण राख्नुहोस्। पहिले विक्रेतासँग समाधान माग्नुहोस्, नसुल्झिए उपभोक्ता संरक्षण निकायलाई सम्पर्क गर्नुहोस्।",
+    "steps": [
+      "Write a factual complaint and desired remedy.",
+      "Use the department's published contact or complaint channel."
+    ],
+    "url": "https://doc.gov.np/",
+    "authority": "Department of Commerce, Supplies and Consumer Protection"
+  },
+  {
+    "slug": "local-services",
+    "cat": "civic",
+    "en": "How do I find my municipality's services and notices?",
+    "ne": "पालिकाका सेवा र सूचना कहाँ हेर्ने?",
+    "alias": "municipality nagarpalika gaunpalika ward notice",
+    "answer": "Local governments publish service charters, budgets, notices and contacts. Use the specific municipality's official website rather than assuming procedures are uniform nationwide.",
+    "answer_ne": "पालिकाले नागरिक वडापत्र, बजेट, सूचना र सम्पर्क प्रकाशित गर्छन्। देशभर एउटै प्रक्रिया ठानेर नबस्नुहोस्।",
+    "steps": [
+      "Locate your municipality through the ministry directory.",
+      "Check the relevant ward and service charter before visiting."
+    ],
+    "url": "https://mofaga.gov.np/",
+    "authority": "Ministry of Federal Affairs and General Administration"
+  },
+  {
+    "slug": "laws",
+    "cat": "civic",
+    "en": "Where can I read Nepal's laws?",
+    "ne": "नेपालका कानुन कहाँ पढ्न पाइन्छ?",
+    "alias": "nepal law act ain niyam constitution",
+    "answer": "The Nepal Law Commission provides legal texts. Check amendment dates and applicable regulations; the original act may not reflect later amendments.",
+    "answer_ne": "नेपाल कानुन आयोगमा कानुनी पाठ पाइन्छ। संशोधन मिति र लागू नियमावली हेर्नुहोस्। मूल ऐनमा पछिल्लो संशोधन नहुन सक्छ।",
+    "steps": [
+      "Search by act or regulation name.",
+      "Seek qualified legal assistance for a dispute or individual case."
+    ],
+    "url": "https://lawcommission.gov.np/",
+    "authority": "Nepal Law Commission"
+  },
+  {
+    "slug": "public-holiday",
+    "cat": "culture",
+    "en": "Is today a public holiday in Nepal?",
+    "ne": "आज नेपालमा सार्वजनिक बिदा हो?",
+    "alias": "aaja bida public holiday calendar chhutti",
+    "answer": "Public holidays can differ by location, community and institution. Check the Home Ministry notice and any relevant provincial or local announcement; a festival does not always imply nationwide closure.",
+    "answer_ne": "सार्वजनिक बिदा स्थान, समुदाय र संस्थाअनुसार फरक हुन सक्छ। गृह मन्त्रालय र सम्बन्धित प्रदेश वा स्थानीय सूचना हेर्नुहोस्।",
+    "steps": [
+      "Match the Bikram Sambat date and year.",
+      "Confirm closure with the office you plan to visit."
+    ],
+    "url": "https://moha.gov.np/",
+    "authority": "Ministry of Home Affairs"
+  },
+  {
+    "slug": "festival-date",
+    "cat": "culture",
+    "en": "How can I confirm a Nepali festival date?",
+    "ne": "नेपाली चाडपर्वको मिति कसरी पुष्टि गर्ने?",
+    "alias": "dashain tihar chhath holi festival date patro",
+    "answer": "Many festival dates follow lunar calendar calculations and change each Gregorian year. Use the calendar for the correct Bikram Sambat year and distinguish observance dates from public holidays.",
+    "answer_ne": "धेरै चाडपर्व चन्द्र पात्रोमा आधारित भएकाले इस्वी वर्षअनुसार मिति बदलिन्छ। सही विक्रम संवत् वर्षको पात्रो र सार्वजनिक बिदा अलग हेर्नुहोस्।",
+    "steps": [
+      "Check the official holiday notice for government closures.",
+      "Confirm local observance dates with community organizers."
+    ],
+    "url": "https://moha.gov.np/",
+    "authority": "Home Ministry holiday reference"
+  },
+  {
+    "slug": "movie-rating",
+    "cat": "culture",
+    "en": "Where can I check Nepali film industry notices?",
+    "ne": "नेपाली चलचित्रसम्बन्धी आधिकारिक सूचना कहाँ हेर्ने?",
+    "alias": "nepali movie cinema film board notice",
+    "answer": "The Film Development Board publishes film-industry notices. For showtimes and ticket availability, use the individual cinema's booking service and verify the venue.",
+    "answer_ne": "चलचित्र विकास बोर्डले चलचित्र क्षेत्रका सूचना प्रकाशित गर्छ। शो समय र टिकटका लागि सम्बन्धित हलको बुकिङ सेवा हेर्नुहोस्।",
+    "steps": [
+      "Check the film title and release date.",
+      "Confirm the cinema, screening language and ticket conditions."
+    ],
+    "url": "https://film.gov.np/",
+    "authority": "Film Development Board"
+  },
+  {
+    "slug": "power-cost",
+    "cat": "daily",
+    "en": "How can I estimate my appliance electricity use?",
+    "ne": "विद्युतीय उपकरणले कति बिजुली खपत गर्छ?",
+    "alias": "bijuli unit power watt electricity bill calculator",
+    "answer": "Energy in kWh equals watts divided by 1,000 multiplied by hours used. A 100-watt appliance running ten hours uses one unit. Actual bills may include slabs and fixed charges.",
+    "answer_ne": "किलोवाट घण्टा बराबर वाटलाई १००० ले भाग गरी चलेको घण्टाले गुणा गर्ने हो। १०० वाटको उपकरण १० घण्टा चल्दा एक युनिट खपत हुन्छ।",
+    "steps": [
+      "Use the electricity calculator with appliance wattage and hours.",
+      "Compare estimated units with meter readings and the applicable tariff."
+    ],
+    "url": "https://www.nea.org.np/",
+    "authority": "Nepal Electricity Authority"
+  },
+  {
+    "slug": "meter-reading",
+    "cat": "daily",
+    "en": "How do I understand my electricity meter reading?",
+    "ne": "बिजुली मिटरको रिडिङ कसरी बुझ्ने?",
+    "alias": "meter reading bijuli unit kwh",
+    "answer": "For a standard cumulative meter, subtract the previous reading from the current reading to estimate units used; special meters can have multipliers or multiple registers.",
+    "answer_ne": "सामान्य संचयी मिटरमा हालको रिडिङबाट अघिल्लो रिडिङ घटाउँदा खपत युनिट आउँछ। विशेष मिटरमा गुणक वा अलग रजिस्टर हुन सक्छ।",
+    "steps": [
+      "Compare the dates and readings on the bill.",
+      "Report suspected errors to your electricity office with photos and receipts."
+    ],
+    "url": "https://www.nea.org.np/",
+    "authority": "Nepal Electricity Authority"
+  },
+  {
+    "slug": "food-budget",
+    "cat": "daily",
+    "en": "How can I compare grocery prices fairly?",
+    "ne": "किराना सामानको मूल्य कसरी तुलना गर्ने?",
+    "alias": "grocery ration kharcha kilo price",
+    "answer": "Convert packages to the same unit, such as rupees per kilogram or litre. The cheapest pack may not have the lowest unit cost; consider spoilage and quality.",
+    "answer_ne": "प्याकेटलाई प्रतिकिलो वा प्रतिलिटर जस्तो समान एकाइमा तुलना गर्नुहोस्। सबैभन्दा सस्तो प्याकेटको एकाइ मूल्य सस्तो नहुन सक्छ।",
+    "steps": [
+      "Divide package price by weight or volume.",
+      "Use the unit-price calculator and compare equivalent quality."
+    ],
+    "url": "https://www.ampis.gov.np/",
+    "authority": "AMPIS price reference"
+  },
+  {
+    "slug": "business-registration",
+    "cat": "business",
+    "en": "Where do I start registering a business in Nepal?",
+    "ne": "नेपालमा व्यवसाय दर्ता कहाँबाट सुरु गर्ने?",
+    "alias": "business company registration firm udyog",
+    "answer": "The correct registration route depends on legal form, activity and location. A company is different from a sole proprietorship; tax and local licensing may be separate.",
+    "answer_ne": "कानुनी स्वरूप, कारोबार र स्थानअनुसार दर्ता प्रक्रिया फरक हुन्छ। कम्पनी र एकल व्यवसाय अलग हुन्। कर र स्थानीय अनुमति छुट्टै हुन सक्छन्।",
+    "steps": [
+      "Identify the legal form and relevant registering authority.",
+      "Confirm PAN, local permits and sector-specific requirements."
+    ],
+    "url": "https://ocr.gov.np/",
+    "authority": "Office of Company Registrar"
+  },
+  {
+    "slug": "business-break-even",
+    "cat": "business",
+    "en": "How do I calculate business break-even sales?",
+    "ne": "व्यवसायको ब्रेकइभन बिक्री कसरी निकाल्ने?",
+    "alias": "business break even profit sales cost",
+    "answer": "Break-even units equal fixed costs divided by selling price minus variable cost per unit. If that margin is zero or negative, extra sales will not cover fixed costs.",
+    "answer_ne": "स्थिर खर्चलाई प्रतिएकाइ बिक्री मूल्यबाट परिवर्तनशील खर्च घटाएको रकमले भाग गर्दा ब्रेकइभन एकाइ आउँछ। मार्जिन शून्य वा ऋणात्मक भए थप बिक्रीले स्थिर खर्च धान्दैन।",
+    "steps": [
+      "List rent, salaries and other fixed costs.",
+      "Use realistic selling prices and variable costs in the calculator."
+    ],
+    "url": "https://www.nrb.org.np/",
+    "authority": "General financial information reference"
+  },
+  {
+    "slug": "vat",
+    "cat": "business",
+    "en": "Where can businesses check VAT registration and filing rules?",
+    "ne": "व्यवसायको भ्याट दर्ता र विवरण नियम कहाँ हेर्ने?",
+    "alias": "vat tax filing business kar pan",
+    "answer": "VAT obligations depend on the nature of supplies, turnover, exemptions and current law. Do not assume PAN registration alone satisfies VAT requirements.",
+    "answer_ne": "भ्याटको दायित्व कारोबारको प्रकार, रकम, छुट र हालको कानुनमा निर्भर हुन्छ। प्यान दर्ता मात्रले भ्याट दायित्व पूरा हुन्छ भन्ने नठान्नुहोस्।",
+    "steps": [
+      "Check current IRD registration and filing guidance.",
+      "Keep invoices and consult a qualified tax professional for your situation."
+    ],
+    "url": "https://ird.gov.np/",
+    "authority": "Inland Revenue Department"
+  }
+]

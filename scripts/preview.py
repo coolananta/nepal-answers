@@ -1,0 +1,12 @@
+from pathlib import Path
+import json,re
+root=Path(__file__).resolve().parents[1];pub=root/'public';pages={}
+for p in pub.rglob('*.html'):
+    key=p.relative_to(pub).as_posix();s=p.read_text(encoding='utf-8')
+    def css(m):return '<style>'+ (p.parent/m.group(1)).read_text(encoding='utf-8')+'</style>'
+    def js(m):return '<script>'+ (p.parent/m.group(1)).read_text(encoding='utf-8')+'</script>'
+    s=re.sub(r'<link rel="stylesheet" href="([^"]+)">',css,s);s=re.sub(r'<script src="([^"]+)"></script>',js,s)
+    s=re.sub(r'<link rel="icon"[^>]*>','',s);pages[key]=s
+payload=json.dumps(pages,ensure_ascii=False).replace('<','\\u003c')
+wrapper='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nepal Answers v2 — Offline preview</title><style>body{margin:0;font-family:system-ui}header{background:#edf2f7;color:#17283b;padding:8px 14px;display:flex;gap:12px;align-items:center;font-size:13px;height:42px;box-sizing:border-box}button{cursor:pointer}iframe{width:100%;height:calc(100dvh - 42px);border:0;display:block}</style><header><button id="back">← Back</button><button id="home">Home</button><span>Offline preview · Official source links open online</span></header><iframe title="Nepal Answers website" id="page"></iframe><script>const pages=PAYLOAD;const frame=document.getElementById('page');let current='index.html',stack=[];function show(key,push=true){if(!pages[key])return;if(push)stack.push(current);current=key;frame.srcdoc=pages[key]}frame.addEventListener('load',()=>{const d=frame.contentDocument;d.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a)return;let h=a.getAttribute('href');if(h.startsWith('#'))return;if(/^https?:/.test(h)){e.preventDefault();window.open(h,'_blank','noopener');return}e.preventDefault();const u=new URL(h,'https://preview.invalid/'+current);const k=u.pathname.slice(1)||'index.html';if(pages[k])show(k)});d.addEventListener('submit',e=>{if(e.target.getAttribute('name')==='question-suggestions'){e.preventDefault();alert('Preview only: no suggestion was sent.')}})});document.getElementById('home').onclick=()=>show('index.html');document.getElementById('back').onclick=()=>{if(stack.length)show(stack.pop(),false)};show(current,false);</script></html>'''
+(root.parent/'nepal-answers-v2-preview.html').write_text(wrapper.replace('PAYLOAD',payload),encoding='utf-8')
