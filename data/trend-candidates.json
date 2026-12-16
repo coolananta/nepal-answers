@@ -221,10 +221,11 @@
       "term": "weather tomorrow",
       "first_seen": "2026-12-15",
       "days_seen": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "status": "needs editorial review",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     "piyush singh": {
       "term": "piyush singh",
@@ -261,8 +262,89 @@
       ],
       "status": "needs editorial review",
       "last_seen": "2026-12-15"
+    },
+    "weather today": {
+      "term": "weather today",
+      "first_seen": "2026-12-16",
+      "days_seen": [
+        "2026-12-16"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-16"
+    },
+    "al-ahli saudi fc vs al-ettifaq standings": {
+      "term": "al-ahli saudi fc vs al-ettifaq standings",
+      "first_seen": "2026-12-16",
+      "days_seen": [
+        "2026-12-16"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-16"
+    },
+    "antequera vs villarreal": {
+      "term": "antequera vs villarreal",
+      "first_seen": "2026-12-16",
+      "days_seen": [
+        "2026-12-16"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-16"
+    },
+    "west indies vs pakistan": {
+      "term": "west indies vs pakistan",
+      "first_seen": "2026-12-16",
+      "days_seen": [
+        "2026-12-16"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-16"
+    },
+    "real zaragoza vs barcelona": {
+      "term": "real zaragoza vs barcelona",
+      "first_seen": "2026-12-16",
+      "days_seen": [
+        "2026-12-16"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-16"
+    },
+    "man city vs bradford city": {
+      "term": "man city vs bradford city",
+      "first_seen": "2026-12-16",
+      "days_seen": [
+        "2026-12-16"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-16"
+    },
+    "copa del rey": {
+      "term": "copa del rey",
+      "first_seen": "2026-12-16",
+      "days_seen": [
+        "2026-12-16"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-16"
+    },
+    "zamora vs betis": {
+      "term": "zamora vs betis",
+      "first_seen": "2026-12-16",
+      "days_seen": [
+        "2026-12-16"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-16"
+    },
+    "al-hazem f.c. vs al-qadsiah fc standings": {
+      "term": "al-hazem f.c. vs al-qadsiah fc standings",
+      "first_seen": "2026-12-16",
+      "days_seen": [
+        "2026-12-16"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-16"
     }
   },
   "source": "https://trends.google.com/trending?geo=NP",
-  "last_success": "2026-12-15T04:54:18.489538+05:45"
+  "last_success": "2026-12-16T07:12:08.226097+05:45"
 }
