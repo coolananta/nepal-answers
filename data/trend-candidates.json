@@ -565,10 +565,11 @@
       "term": "australia vs sri lanka",
       "first_seen": "2026-12-18",
       "days_seen": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-20"
       ],
       "status": "needs editorial review",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-20"
     },
     "cricket live": {
       "term": "cricket live",
@@ -637,10 +638,11 @@
       "term": "new zealand national cricket team vs australia national cricket team",
       "first_seen": "2026-12-19",
       "days_seen": [
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "status": "needs editorial review",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     "sydney thunder vs sydney sixers": {
       "term": "sydney thunder vs sydney sixers",
@@ -695,8 +697,80 @@
       ],
       "status": "needs editorial review",
       "last_seen": "2026-12-19"
+    },
+    "hobart hurricanes vs perth scorchers": {
+      "term": "hobart hurricanes vs perth scorchers",
+      "first_seen": "2026-12-20",
+      "days_seen": [
+        "2026-12-20"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-20"
+    },
+    "पुलिस": {
+      "term": "पुलिस",
+      "first_seen": "2026-12-20",
+      "days_seen": [
+        "2026-12-20"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-20"
+    },
+    "jersey vs italy": {
+      "term": "jersey vs italy",
+      "first_seen": "2026-12-20",
+      "days_seen": [
+        "2026-12-20"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-20"
+    },
+    "united arab emirates national cricket team vs namibia national cricket team match scorecard": {
+      "term": "united arab emirates national cricket team vs namibia national cricket team match scorecard",
+      "first_seen": "2026-12-20",
+      "days_seen": [
+        "2026-12-20"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-20"
+    },
+    "nam vs uae": {
+      "term": "nam vs uae",
+      "first_seen": "2026-12-20",
+      "days_seen": [
+        "2026-12-20"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-20"
+    },
+    "french cup": {
+      "term": "french cup",
+      "first_seen": "2026-12-20",
+      "days_seen": [
+        "2026-12-20"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-20"
+    },
+    "as roma vs juventus fc standings": {
+      "term": "as roma vs juventus fc standings",
+      "first_seen": "2026-12-20",
+      "days_seen": [
+        "2026-12-20"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-20"
+    },
+    "la liga": {
+      "term": "la liga",
+      "first_seen": "2026-12-20",
+      "days_seen": [
+        "2026-12-20"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-20"
     }
   },
   "source": "https://trends.google.com/trending?geo=NP",
-  "last_success": "2026-12-19T16:41:02.127959+05:45"
+  "last_success": "2026-12-20T16:45:22.761500+05:45"
 }
