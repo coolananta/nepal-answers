@@ -775,10 +775,11 @@
       "term": "sheikh hasina",
       "first_seen": "2026-12-21",
       "days_seen": [
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "status": "needs editorial review",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-23"
     },
     "melbourne stars vs brisbane heat": {
       "term": "melbourne stars vs brisbane heat",
@@ -941,8 +942,89 @@
       ],
       "status": "needs editorial review",
       "last_seen": "2026-12-22"
+    },
+    "christmas 2026": {
+      "term": "christmas 2026",
+      "first_seen": "2026-12-23",
+      "days_seen": [
+        "2026-12-23"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-23"
+    },
+    "warriors vs mavericks": {
+      "term": "warriors vs mavericks",
+      "first_seen": "2026-12-23",
+      "days_seen": [
+        "2026-12-23"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-23"
+    },
+    "clint eastwood": {
+      "term": "clint eastwood",
+      "first_seen": "2026-12-23",
+      "days_seen": [
+        "2026-12-23"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-23"
+    },
+    "बाबुराम भट्टराई": {
+      "term": "बाबुराम भट्टराई",
+      "first_seen": "2026-12-23",
+      "days_seen": [
+        "2026-12-23"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-23"
+    },
+    "supercoppa italiana": {
+      "term": "supercoppa italiana",
+      "first_seen": "2026-12-23",
+      "days_seen": [
+        "2026-12-23"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-23"
+    },
+    "inter milan": {
+      "term": "inter milan",
+      "first_seen": "2026-12-23",
+      "days_seen": [
+        "2026-12-23"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-23"
+    },
+    "inter vs lazio": {
+      "term": "inter vs lazio",
+      "first_seen": "2026-12-23",
+      "days_seen": [
+        "2026-12-23"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-23"
+    },
+    "x": {
+      "term": "x",
+      "first_seen": "2026-12-23",
+      "days_seen": [
+        "2026-12-23"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-23"
+    },
+    "umesh shrestha": {
+      "term": "umesh shrestha",
+      "first_seen": "2026-12-23",
+      "days_seen": [
+        "2026-12-23"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-23"
     }
   },
   "source": "https://trends.google.com/trending?geo=NP",
-  "last_success": "2026-12-22T18:39:16.690293+05:45"
+  "last_success": "2026-12-23T18:20:09.425521+05:45"
 }
