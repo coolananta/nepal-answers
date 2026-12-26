@@ -713,10 +713,11 @@
       "term": "पुलिस",
       "first_seen": "2026-12-20",
       "days_seen": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-26"
       ],
       "status": "needs editorial review",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-26"
     },
     "jersey vs italy": {
       "term": "jersey vs italy",
@@ -1186,8 +1187,89 @@
       ],
       "status": "needs editorial review",
       "last_seen": "2026-12-25"
+    },
+    "south africa vs england": {
+      "term": "south africa vs england",
+      "first_seen": "2026-12-26",
+      "days_seen": [
+        "2026-12-26"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-26"
+    },
+    "big bash league": {
+      "term": "big bash league",
+      "first_seen": "2026-12-26",
+      "days_seen": [
+        "2026-12-26"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-26"
+    },
+    "अन्नपूर्ण पोष्ट": {
+      "term": "अन्नपूर्ण पोष्ट",
+      "first_seen": "2026-12-26",
+      "days_seen": [
+        "2026-12-26"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-26"
+    },
+    "warriors vs nuggets": {
+      "term": "warriors vs nuggets",
+      "first_seen": "2026-12-26",
+      "days_seen": [
+        "2026-12-26"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-26"
+    },
+    "मौसम": {
+      "term": "मौसम",
+      "first_seen": "2026-12-26",
+      "days_seen": [
+        "2026-12-26"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-26"
+    },
+    "australia vs new zealand": {
+      "term": "australia vs new zealand",
+      "first_seen": "2026-12-26",
+      "days_seen": [
+        "2026-12-26"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-26"
+    },
+    "वर्षा": {
+      "term": "वर्षा",
+      "first_seen": "2026-12-26",
+      "days_seen": [
+        "2026-12-26"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-26"
+    },
+    "nba": {
+      "term": "nba",
+      "first_seen": "2026-12-26",
+      "days_seen": [
+        "2026-12-26"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-26"
+    },
+    "king movie review shah rukh khan": {
+      "term": "king movie review shah rukh khan",
+      "first_seen": "2026-12-26",
+      "days_seen": [
+        "2026-12-26"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-26"
     }
   },
   "source": "https://trends.google.com/trending?geo=NP",
-  "last_success": "2026-12-25T18:15:16.275185+05:45"
+  "last_success": "2026-12-26T17:35:49.866227+05:45"
 }
