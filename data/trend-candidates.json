@@ -267,10 +267,11 @@
       "term": "weather today",
       "first_seen": "2026-12-16",
       "days_seen": [
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-27"
       ],
       "status": "needs editorial review",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-27"
     },
     "al-ahli saudi fc vs al-ettifaq standings": {
       "term": "al-ahli saudi fc vs al-ettifaq standings",
@@ -1228,10 +1229,11 @@
       "term": "मौसम",
       "first_seen": "2026-12-26",
       "days_seen": [
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "status": "needs editorial review",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     "australia vs new zealand": {
       "term": "australia vs new zealand",
@@ -1268,8 +1270,80 @@
       ],
       "status": "needs editorial review",
       "last_seen": "2026-12-26"
+    },
+    "michael rae": {
+      "term": "michael rae",
+      "first_seen": "2026-12-27",
+      "days_seen": [
+        "2026-12-27"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-27"
+    },
+    "australia national cricket team vs new zealand national cricket team": {
+      "term": "australia national cricket team vs new zealand national cricket team",
+      "first_seen": "2026-12-27",
+      "days_seen": [
+        "2026-12-27"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-27"
+    },
+    "साहरुख खान": {
+      "term": "साहरुख खान",
+      "first_seen": "2026-12-27",
+      "days_seen": [
+        "2026-12-27"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-27"
+    },
+    "afc champions league": {
+      "term": "afc champions league",
+      "first_seen": "2026-12-27",
+      "days_seen": [
+        "2026-12-27"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-27"
+    },
+    "todd murphy": {
+      "term": "todd murphy",
+      "first_seen": "2026-12-27",
+      "days_seen": [
+        "2026-12-27"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-27"
+    },
+    "weather": {
+      "term": "weather",
+      "first_seen": "2026-12-27",
+      "days_seen": [
+        "2026-12-27"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-27"
+    },
+    "sri lanka national cricket team": {
+      "term": "sri lanka national cricket team",
+      "first_seen": "2026-12-27",
+      "days_seen": [
+        "2026-12-27"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-27"
+    },
+    "newcastle united f.c. vs man city standings": {
+      "term": "newcastle united f.c. vs man city standings",
+      "first_seen": "2026-12-27",
+      "days_seen": [
+        "2026-12-27"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-27"
     }
   },
   "source": "https://trends.google.com/trending?geo=NP",
-  "last_success": "2026-12-26T17:35:49.866227+05:45"
+  "last_success": "2026-12-27T17:42:52.595921+05:45"
 }
