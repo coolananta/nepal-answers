@@ -603,10 +603,11 @@
       "term": "nathan smith",
       "first_seen": "2026-12-18",
       "days_seen": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-30"
       ],
       "status": "needs editorial review",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-30"
     },
     "nepal vs namibia": {
       "term": "nepal vs namibia",
@@ -1287,10 +1288,11 @@
       "first_seen": "2026-12-27",
       "days_seen": [
         "2026-12-27",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "status": "needs editorial review",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     "साहरुख खान": {
       "term": "साहरुख खान",
@@ -1455,8 +1457,80 @@
       ],
       "status": "needs editorial review",
       "last_seen": "2026-12-29"
+    },
+    "irandu vaanam movie": {
+      "term": "irandu vaanam movie",
+      "first_seen": "2026-12-30",
+      "days_seen": [
+        "2026-12-30"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-30"
+    },
+    "lakers vs rockets": {
+      "term": "lakers vs rockets",
+      "first_seen": "2026-12-30",
+      "days_seen": [
+        "2026-12-30"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-30"
+    },
+    "tamu lhosar": {
+      "term": "tamu lhosar",
+      "first_seen": "2026-12-30",
+      "days_seen": [
+        "2026-12-30"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-30"
+    },
+    "hull city vs leeds united f.c. standings": {
+      "term": "hull city vs leeds united f.c. standings",
+      "first_seen": "2026-12-30",
+      "days_seen": [
+        "2026-12-30"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-30"
+    },
+    "everton vs man city standings": {
+      "term": "everton vs man city standings",
+      "first_seen": "2026-12-30",
+      "days_seen": [
+        "2026-12-30"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-30"
+    },
+    "pl": {
+      "term": "pl",
+      "first_seen": "2026-12-30",
+      "days_seen": [
+        "2026-12-30"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-30"
+    },
+    "premier league": {
+      "term": "premier league",
+      "first_seen": "2026-12-30",
+      "days_seen": [
+        "2026-12-30"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-30"
+    },
+    "prema rawat": {
+      "term": "prema rawat",
+      "first_seen": "2026-12-30",
+      "days_seen": [
+        "2026-12-30"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2026-12-30"
     }
   },
   "source": "https://trends.google.com/trending?geo=NP",
-  "last_success": "2026-12-29T19:35:27.823934+05:45"
+  "last_success": "2026-12-30T18:46:46.667918+05:45"
 }
