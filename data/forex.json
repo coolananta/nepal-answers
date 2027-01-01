@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "fetched_at": "2026-12-31T19:07:43.164640+05:45",
+  "date": "2027-01-01",
+  "fetched_at": "2027-01-01T19:37:42.116729+05:45",
   "rates": [
     {
       "currency": {
@@ -15,112 +15,112 @@
         "iso3": "USD",
         "unit": 1
       },
-      "buy": "149.59",
-      "sell": "150.19"
+      "buy": "149.24",
+      "sell": "149.84"
     },
     {
       "currency": {
         "iso3": "EUR",
         "unit": 1
       },
-      "buy": "158.72",
-      "sell": "159.36"
+      "buy": "158.24",
+      "sell": "158.88"
     },
     {
       "currency": {
         "iso3": "GBP",
         "unit": 1
       },
-      "buy": "190.09",
-      "sell": "190.85"
+      "buy": "189.85",
+      "sell": "190.61"
     },
     {
       "currency": {
         "iso3": "CHF",
         "unit": 1
       },
-      "buy": "172.41",
-      "sell": "173.10"
+      "buy": "171.16",
+      "sell": "171.84"
     },
     {
       "currency": {
         "iso3": "AUD",
         "unit": 1
       },
-      "buy": "96.95",
-      "sell": "97.34"
+      "buy": "96.77",
+      "sell": "97.16"
     },
     {
       "currency": {
         "iso3": "CAD",
         "unit": 1
       },
-      "buy": "103.63",
-      "sell": "104.04"
+      "buy": "103.43",
+      "sell": "103.85"
     },
     {
       "currency": {
         "iso3": "SGD",
         "unit": 1
       },
-      "buy": "114.92",
-      "sell": "115.38"
+      "buy": "114.57",
+      "sell": "115.03"
     },
     {
       "currency": {
         "iso3": "JPY",
         "unit": 10
       },
-      "buy": "9.21",
-      "sell": "9.25"
+      "buy": "9.18",
+      "sell": "9.22"
     },
     {
       "currency": {
         "iso3": "CNY",
         "unit": 1
       },
-      "buy": "22.45",
-      "sell": "22.54"
+      "buy": "22.39",
+      "sell": "22.48"
     },
     {
       "currency": {
         "iso3": "SAR",
         "unit": 1
       },
-      "buy": "39.86",
-      "sell": "40.02"
+      "buy": "39.75",
+      "sell": "39.91"
     },
     {
       "currency": {
         "iso3": "QAR",
         "unit": 1
       },
-      "buy": "41.04",
-      "sell": "41.20"
+      "buy": "40.93",
+      "sell": "41.09"
     },
     {
       "currency": {
         "iso3": "THB",
         "unit": 1
       },
-      "buy": "4.40",
-      "sell": "4.42"
+      "buy": "4.37",
+      "sell": "4.39"
     },
     {
       "currency": {
         "iso3": "AED",
         "unit": 1
       },
-      "buy": "40.73",
-      "sell": "40.89"
+      "buy": "40.63",
+      "sell": "40.80"
     },
     {
       "currency": {
         "iso3": "MYR",
         "unit": 1
       },
-      "buy": "35.89",
-      "sell": "36.04"
+      "buy": "35.70",
+      "sell": "35.85"
     },
     {
       "currency": {
@@ -128,55 +128,55 @@
         "unit": 100
       },
       "buy": "11.22",
-      "sell": "11.27"
+      "sell": "11.26"
     },
     {
       "currency": {
         "iso3": "SEK",
         "unit": 1
       },
-      "buy": "14.14",
-      "sell": "14.20"
+      "buy": "14.10",
+      "sell": "14.16"
     },
     {
       "currency": {
         "iso3": "DKK",
         "unit": 1
       },
-      "buy": "21.23",
-      "sell": "21.32"
+      "buy": "21.17",
+      "sell": "21.25"
     },
     {
       "currency": {
         "iso3": "HKD",
         "unit": 1
       },
-      "buy": "19.08",
-      "sell": "19.15"
+      "buy": "19.03",
+      "sell": "19.11"
     },
     {
       "currency": {
         "iso3": "KWD",
         "unit": 1
       },
-      "buy": "482.00",
-      "sell": "483.94"
+      "buy": "480.72",
+      "sell": "482.65"
     },
     {
       "currency": {
         "iso3": "BHD",
         "unit": 1
       },
-      "buy": "396.74",
-      "sell": "398.33"
+      "buy": "395.78",
+      "sell": "397.37"
     },
     {
       "currency": {
         "iso3": "OMR",
         "unit": 1
       },
-      "buy": "388.55",
-      "sell": "390.10"
+      "buy": "387.61",
+      "sell": "389.16"
     }
   ],
   "source": "https://www.nrb.org.np/forex/"
