@@ -698,10 +698,11 @@
       "term": "vijay hazare trophy",
       "first_seen": "2026-12-19",
       "days_seen": [
-        "2026-12-19"
+        "2026-12-19",
+        "2027-01-02"
       ],
       "status": "needs editorial review",
-      "last_seen": "2026-12-19"
+      "last_seen": "2027-01-02"
     },
     "hobart hurricanes vs perth scorchers": {
       "term": "hobart hurricanes vs perth scorchers",
@@ -1693,8 +1694,89 @@
       ],
       "status": "needs editorial review",
       "last_seen": "2027-01-01"
+    },
+    "rayo vs atlético": {
+      "term": "rayo vs atlético",
+      "first_seen": "2027-01-02",
+      "days_seen": [
+        "2027-01-02"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2027-01-02"
+    },
+    "cagliari vs genoa": {
+      "term": "cagliari vs genoa",
+      "first_seen": "2027-01-02",
+      "days_seen": [
+        "2027-01-02"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2027-01-02"
+    },
+    "brighton vs man utd": {
+      "term": "brighton vs man utd",
+      "first_seen": "2027-01-02",
+      "days_seen": [
+        "2027-01-02"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2027-01-02"
+    },
+    "rinku singh": {
+      "term": "rinku singh",
+      "first_seen": "2027-01-02",
+      "days_seen": [
+        "2027-01-02"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2027-01-02"
+    },
+    "uae": {
+      "term": "uae",
+      "first_seen": "2027-01-02",
+      "days_seen": [
+        "2027-01-02"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2027-01-02"
+    },
+    "iran": {
+      "term": "iran",
+      "first_seen": "2027-01-02",
+      "days_seen": [
+        "2027-01-02"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2027-01-02"
+    },
+    "saim ayub": {
+      "term": "saim ayub",
+      "first_seen": "2027-01-02",
+      "days_seen": [
+        "2027-01-02"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2027-01-02"
+    },
+    "समाचार": {
+      "term": "समाचार",
+      "first_seen": "2027-01-02",
+      "days_seen": [
+        "2027-01-02"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2027-01-02"
+    },
+    "leeds united f.c. vs everton f.c. standings": {
+      "term": "leeds united f.c. vs everton f.c. standings",
+      "first_seen": "2027-01-02",
+      "days_seen": [
+        "2027-01-02"
+      ],
+      "status": "needs editorial review",
+      "last_seen": "2027-01-02"
     }
   },
   "source": "https://trends.google.com/trending?geo=NP",
-  "last_success": "2027-01-01T19:37:42.116729+05:45"
+  "last_success": "2027-01-02T18:17:11.442987+05:45"
 }
